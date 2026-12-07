@@ -1,0 +1,60 @@
+R version 4.4.1 (2024-06-14)
+Platform: x86_64-conda-linux-gnu
+Running under: Rocky Linux 8.9 (Green Obsidian)
+
+Matrix products: default
+BLAS/LAPACK: <conda-env>/lib/libopenblasp-r0.3.28.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              
+ [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    
+ [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   
+ [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                 
+ [9] LC_ADDRESS=C               LC_TELEPHONE=C            
+[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       
+
+time zone: Asia/Tokyo
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.15.4
+
+loaded via a namespace (and not attached):
+ [1] SummarizedExperiment_1.36.0 Biobase_2.66.0             
+ [3] lattice_0.22-6              tools_4.4.1                
+ [5] stats4_4.4.1                parallel_4.4.1             
+ [7] DEoptimR_1.1-3-1            cluster_2.1.6              
+ [9] pkgconfig_2.0.3             BiocNeighbors_2.0.1        
+[11] Matrix_1.6-5                checkmate_2.3.3            
+[13] S4Vectors_0.44.0            dqrng_0.4.1                
+[15] readxl_1.4.5                lifecycle_1.0.4            
+[17] GenomeInfoDbData_1.2.13     compiler_4.4.1             
+[19] statmod_1.5.1               aricode_1.0.3              
+[21] bluster_1.16.0              codetools_0.2-20           
+[23] GenomeInfoDb_1.42.3         rpca_0.2.3                 
+[25] crayon_1.5.3                rrcov_1.7-7                
+[27] BiocParallel_1.40.2         SingleCellExperiment_1.28.1
+[29] DelayedArray_0.32.0         limma_3.62.2               
+[31] splatter_1.30.0             abind_1.4-8                
+[33] mclust_6.1.2                RSpectra_0.16-2            
+[35] robustbase_0.99-4-1         digest_0.6.37              
+[37] rsvd_1.0.5                  locfit_1.5-9.12            
+[39] metapod_1.14.0              mvtnorm_1.3-2              
+[41] BiocSingular_1.22.0         pcaPP_2.0-5                
+[43] grid_4.4.1                  cli_3.6.3                  
+[45] SparseArray_1.6.2           magrittr_2.0.3             
+[47] S4Arrays_1.6.0              edgeR_4.4.2                
+[49] UCSC.utils_1.2.0            backports_1.5.0            
+[51] XVector_0.46.0              httr_1.4.7                 
+[53] matrixStats_1.4.1           igraph_2.2.1               
+[55] scran_1.34.0                cellranger_1.1.0           
+[57] ScaledMatrix_1.14.0         beachmat_2.22.0            
+[59] GenomicRanges_1.58.0        IRanges_2.40.1             
+[61] irlba_2.3.5.1               rlang_1.1.4                
+[63] Rcpp_1.0.13                 scuttle_1.16.0             
+[65] BiocGenerics_0.52.0         jsonlite_1.8.9             
+[67] R6_2.5.1                    MatrixGenerics_1.18.1      
+[69] zlibbioc_1.52.0            

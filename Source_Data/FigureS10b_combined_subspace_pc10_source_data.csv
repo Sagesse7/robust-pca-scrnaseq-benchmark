@@ -1,0 +1,1201 @@
+Panel,Series,ParamID,DoubletFractionPct,ShiftedSourceSingletPct,Method,Replicate,SimilarityPC10
+b,Doublets only,7,2,0,PCA,1,0.958656818098983
+b,Doublets only,7,2,0,PCA,2,0.942108775575596
+b,Doublets only,7,2,0,PCA,3,0.923659460047857
+b,Doublets only,7,2,0,PCA,4,0.96677569908141
+b,Doublets only,7,2,0,PCA,5,0.964785385783539
+b,Doublets only,7,2,0,PCA,6,0.967744521893583
+b,Doublets only,7,2,0,PCA,7,0.970282564365396
+b,Doublets only,7,2,0,PCA,8,0.920124460199153
+b,Doublets only,7,2,0,PCA,9,0.919884699300166
+b,Doublets only,7,2,0,PCA,10,0.956916655644314
+b,+ 2% shifted source singlets,22,2,2,PCA,1,0.943613892908519
+b,+ 2% shifted source singlets,22,2,2,PCA,2,0.942202691035865
+b,+ 2% shifted source singlets,22,2,2,PCA,3,0.910552575157947
+b,+ 2% shifted source singlets,22,2,2,PCA,4,0.966016501010068
+b,+ 2% shifted source singlets,22,2,2,PCA,5,0.963440136745301
+b,+ 2% shifted source singlets,22,2,2,PCA,6,0.968655116736913
+b,+ 2% shifted source singlets,22,2,2,PCA,7,0.970415468298719
+b,+ 2% shifted source singlets,22,2,2,PCA,8,0.931385694304755
+b,+ 2% shifted source singlets,22,2,2,PCA,9,0.922963389924862
+b,+ 2% shifted source singlets,22,2,2,PCA,10,0.967585127770502
+b,+ 10% shifted source singlets,23,2,10,PCA,1,0.95041980368322
+b,+ 10% shifted source singlets,23,2,10,PCA,2,0.945073776512618
+b,+ 10% shifted source singlets,23,2,10,PCA,3,0.895495384083326
+b,+ 10% shifted source singlets,23,2,10,PCA,4,0.960308282582565
+b,+ 10% shifted source singlets,23,2,10,PCA,5,0.950150888394922
+b,+ 10% shifted source singlets,23,2,10,PCA,6,0.963206250811689
+b,+ 10% shifted source singlets,23,2,10,PCA,7,0.960282074011096
+b,+ 10% shifted source singlets,23,2,10,PCA,8,0.917844855114047
+b,+ 10% shifted source singlets,23,2,10,PCA,9,0.925111904308382
+b,+ 10% shifted source singlets,23,2,10,PCA,10,0.970017436652169
+b,Doublets only,8,5,0,PCA,1,0.90212261268644
+b,Doublets only,8,5,0,PCA,2,0.848045756984376
+b,Doublets only,8,5,0,PCA,3,0.897288193855773
+b,Doublets only,8,5,0,PCA,4,0.890273516635102
+b,Doublets only,8,5,0,PCA,5,0.845178229918828
+b,Doublets only,8,5,0,PCA,6,0.897785646416281
+b,Doublets only,8,5,0,PCA,7,0.906376654717494
+b,Doublets only,8,5,0,PCA,8,0.930710765284165
+b,Doublets only,8,5,0,PCA,9,0.903308920948273
+b,Doublets only,8,5,0,PCA,10,0.908414603017888
+b,+ 2% shifted source singlets,24,5,2,PCA,1,0.900115208989339
+b,+ 2% shifted source singlets,24,5,2,PCA,2,0.846202707645507
+b,+ 2% shifted source singlets,24,5,2,PCA,3,0.888692067523812
+b,+ 2% shifted source singlets,24,5,2,PCA,4,0.887967123456952
+b,+ 2% shifted source singlets,24,5,2,PCA,5,0.842153993348518
+b,+ 2% shifted source singlets,24,5,2,PCA,6,0.901616214560636
+b,+ 2% shifted source singlets,24,5,2,PCA,7,0.915790893670314
+b,+ 2% shifted source singlets,24,5,2,PCA,8,0.930396406665573
+b,+ 2% shifted source singlets,24,5,2,PCA,9,0.903443630605804
+b,+ 2% shifted source singlets,24,5,2,PCA,10,0.913150983177408
+b,+ 10% shifted source singlets,25,5,10,PCA,1,0.901050298969238
+b,+ 10% shifted source singlets,25,5,10,PCA,2,0.85653422882852
+b,+ 10% shifted source singlets,25,5,10,PCA,3,0.896389094537891
+b,+ 10% shifted source singlets,25,5,10,PCA,4,0.885669413959274
+b,+ 10% shifted source singlets,25,5,10,PCA,5,0.83875595263146
+b,+ 10% shifted source singlets,25,5,10,PCA,6,0.902008978133031
+b,+ 10% shifted source singlets,25,5,10,PCA,7,0.897422705902562
+b,+ 10% shifted source singlets,25,5,10,PCA,8,0.930065981493087
+b,+ 10% shifted source singlets,25,5,10,PCA,9,0.903240450319059
+b,+ 10% shifted source singlets,25,5,10,PCA,10,0.904827475116664
+b,Doublets only,9,8,0,PCA,1,0.879776593521069
+b,Doublets only,9,8,0,PCA,2,0.805394640741119
+b,Doublets only,9,8,0,PCA,3,0.828300361684836
+b,Doublets only,9,8,0,PCA,4,0.867796114123633
+b,Doublets only,9,8,0,PCA,5,0.815753102737245
+b,Doublets only,9,8,0,PCA,6,0.848170898487194
+b,Doublets only,9,8,0,PCA,7,0.886694477717619
+b,Doublets only,9,8,0,PCA,8,0.85586480721261
+b,Doublets only,9,8,0,PCA,9,0.884148229340534
+b,Doublets only,9,8,0,PCA,10,0.870768428636597
+b,+ 2% shifted source singlets,26,8,2,PCA,1,0.87968224903498
+b,+ 2% shifted source singlets,26,8,2,PCA,2,0.803255232706085
+b,+ 2% shifted source singlets,26,8,2,PCA,3,0.83179319230989
+b,+ 2% shifted source singlets,26,8,2,PCA,4,0.866226490887564
+b,+ 2% shifted source singlets,26,8,2,PCA,5,0.809482697021586
+b,+ 2% shifted source singlets,26,8,2,PCA,6,0.863780372150103
+b,+ 2% shifted source singlets,26,8,2,PCA,7,0.888086137738945
+b,+ 2% shifted source singlets,26,8,2,PCA,8,0.854950051067253
+b,+ 2% shifted source singlets,26,8,2,PCA,9,0.874264436965672
+b,+ 2% shifted source singlets,26,8,2,PCA,10,0.879096615704615
+b,+ 10% shifted source singlets,27,8,10,PCA,1,0.875480004691219
+b,+ 10% shifted source singlets,27,8,10,PCA,2,0.807231324093981
+b,+ 10% shifted source singlets,27,8,10,PCA,3,0.851268675357511
+b,+ 10% shifted source singlets,27,8,10,PCA,4,0.863551341865321
+b,+ 10% shifted source singlets,27,8,10,PCA,5,0.8031382816836
+b,+ 10% shifted source singlets,27,8,10,PCA,6,0.87540942633206
+b,+ 10% shifted source singlets,27,8,10,PCA,7,0.86434111687817
+b,+ 10% shifted source singlets,27,8,10,PCA,8,0.857188763452629
+b,+ 10% shifted source singlets,27,8,10,PCA,9,0.88511951574171
+b,+ 10% shifted source singlets,27,8,10,PCA,10,0.862568022491196
+b,Doublets only,11,15,0,PCA,1,0.763439378040287
+b,Doublets only,11,15,0,PCA,2,0.720157356757719
+b,Doublets only,11,15,0,PCA,3,0.775424438434075
+b,Doublets only,11,15,0,PCA,4,0.836452483416886
+b,Doublets only,11,15,0,PCA,5,0.766503791348489
+b,Doublets only,11,15,0,PCA,6,0.787987776664617
+b,Doublets only,11,15,0,PCA,7,0.781687838573336
+b,Doublets only,11,15,0,PCA,8,0.76674481493884
+b,Doublets only,11,15,0,PCA,9,0.83118255513516
+b,Doublets only,11,15,0,PCA,10,0.802297212029728
+b,+ 2% shifted source singlets,28,15,2,PCA,1,0.766145259790314
+b,+ 2% shifted source singlets,28,15,2,PCA,2,0.721784937221222
+b,+ 2% shifted source singlets,28,15,2,PCA,3,0.775490646012302
+b,+ 2% shifted source singlets,28,15,2,PCA,4,0.832101961627334
+b,+ 2% shifted source singlets,28,15,2,PCA,5,0.766265129858192
+b,+ 2% shifted source singlets,28,15,2,PCA,6,0.790196603566128
+b,+ 2% shifted source singlets,28,15,2,PCA,7,0.77512414751964
+b,+ 2% shifted source singlets,28,15,2,PCA,8,0.767940998169138
+b,+ 2% shifted source singlets,28,15,2,PCA,9,0.827094876928905
+b,+ 2% shifted source singlets,28,15,2,PCA,10,0.80190634395278
+b,+ 10% shifted source singlets,29,15,10,PCA,1,0.768835433308469
+b,+ 10% shifted source singlets,29,15,10,PCA,2,0.730299164919017
+b,+ 10% shifted source singlets,29,15,10,PCA,3,0.762298266150354
+b,+ 10% shifted source singlets,29,15,10,PCA,4,0.813934611638017
+b,+ 10% shifted source singlets,29,15,10,PCA,5,0.748527806274153
+b,+ 10% shifted source singlets,29,15,10,PCA,6,0.790036631716126
+b,+ 10% shifted source singlets,29,15,10,PCA,7,0.780012235862269
+b,+ 10% shifted source singlets,29,15,10,PCA,8,0.776935617406156
+b,+ 10% shifted source singlets,29,15,10,PCA,9,0.815028639224695
+b,+ 10% shifted source singlets,29,15,10,PCA,10,0.782211518729954
+b,Doublets only,7,2,0,PcaGrid,1,0.654453969314078
+b,Doublets only,7,2,0,PcaGrid,2,0.470385496388123
+b,Doublets only,7,2,0,PcaGrid,3,0.571159060066374
+b,Doublets only,7,2,0,PcaGrid,4,0.649478612585638
+b,Doublets only,7,2,0,PcaGrid,5,0.664580108206269
+b,Doublets only,7,2,0,PcaGrid,6,0.460573300058901
+b,Doublets only,7,2,0,PcaGrid,7,0.37752388557785
+b,Doublets only,7,2,0,PcaGrid,8,0.562870402206429
+b,Doublets only,7,2,0,PcaGrid,9,0.661136856630794
+b,Doublets only,7,2,0,PcaGrid,10,0.479297636546668
+b,+ 2% shifted source singlets,22,2,2,PcaGrid,1,0.66484229239726
+b,+ 2% shifted source singlets,22,2,2,PcaGrid,2,0.472700089357455
+b,+ 2% shifted source singlets,22,2,2,PcaGrid,3,0.476850816901618
+b,+ 2% shifted source singlets,22,2,2,PcaGrid,4,0.65194170301291
+b,+ 2% shifted source singlets,22,2,2,PcaGrid,5,0.6724330826702
+b,+ 2% shifted source singlets,22,2,2,PcaGrid,6,0.478124408730164
+b,+ 2% shifted source singlets,22,2,2,PcaGrid,7,0.473346719542019
+b,+ 2% shifted source singlets,22,2,2,PcaGrid,8,0.568249232573372
+b,+ 2% shifted source singlets,22,2,2,PcaGrid,9,0.66226219096525
+b,+ 2% shifted source singlets,22,2,2,PcaGrid,10,0.572758058491795
+b,+ 10% shifted source singlets,23,2,10,PcaGrid,1,0.663381989581464
+b,+ 10% shifted source singlets,23,2,10,PcaGrid,2,0.377688414748419
+b,+ 10% shifted source singlets,23,2,10,PcaGrid,3,0.658724245992829
+b,+ 10% shifted source singlets,23,2,10,PcaGrid,4,0.643306914961832
+b,+ 10% shifted source singlets,23,2,10,PcaGrid,5,0.670824585798767
+b,+ 10% shifted source singlets,23,2,10,PcaGrid,6,0.567045618313857
+b,+ 10% shifted source singlets,23,2,10,PcaGrid,7,0.46700757546635
+b,+ 10% shifted source singlets,23,2,10,PcaGrid,8,0.463652169313866
+b,+ 10% shifted source singlets,23,2,10,PcaGrid,9,0.655884099858689
+b,+ 10% shifted source singlets,23,2,10,PcaGrid,10,0.57056282125415
+b,Doublets only,8,5,0,PcaGrid,1,0.280206154066507
+b,Doublets only,8,5,0,PcaGrid,2,0.101949917238027
+b,Doublets only,8,5,0,PcaGrid,3,0.43178777135524
+b,Doublets only,8,5,0,PcaGrid,4,0.284153669207021
+b,Doublets only,8,5,0,PcaGrid,5,0.382351717621722
+b,Doublets only,8,5,0,PcaGrid,6,0.267091724320586
+b,Doublets only,8,5,0,PcaGrid,7,0.00873174965671052
+b,Doublets only,8,5,0,PcaGrid,8,0.198177733289273
+b,Doublets only,8,5,0,PcaGrid,9,0.467405766084087
+b,Doublets only,8,5,0,PcaGrid,10,0.194475668544069
+b,+ 2% shifted source singlets,24,5,2,PcaGrid,1,0.283857413119473
+b,+ 2% shifted source singlets,24,5,2,PcaGrid,2,0.282793469277673
+b,+ 2% shifted source singlets,24,5,2,PcaGrid,3,0.548680567160702
+b,+ 2% shifted source singlets,24,5,2,PcaGrid,4,0.462443621361065
+b,+ 2% shifted source singlets,24,5,2,PcaGrid,5,0.383569823927386
+b,+ 2% shifted source singlets,24,5,2,PcaGrid,6,0.361795355587206
+b,+ 2% shifted source singlets,24,5,2,PcaGrid,7,0.00549646384447495
+b,+ 2% shifted source singlets,24,5,2,PcaGrid,8,0.197554892587467
+b,+ 2% shifted source singlets,24,5,2,PcaGrid,9,0.376923561199261
+b,+ 2% shifted source singlets,24,5,2,PcaGrid,10,0.38142293896523
+b,+ 10% shifted source singlets,25,5,10,PcaGrid,1,0.286309301049905
+b,+ 10% shifted source singlets,25,5,10,PcaGrid,2,0.189228208603352
+b,+ 10% shifted source singlets,25,5,10,PcaGrid,3,0.439328672235387
+b,+ 10% shifted source singlets,25,5,10,PcaGrid,4,0.381443631144989
+b,+ 10% shifted source singlets,25,5,10,PcaGrid,5,0.486687357991973
+b,+ 10% shifted source singlets,25,5,10,PcaGrid,6,0.280830962992501
+b,+ 10% shifted source singlets,25,5,10,PcaGrid,7,0.106236995212145
+b,+ 10% shifted source singlets,25,5,10,PcaGrid,8,0.201117426881527
+b,+ 10% shifted source singlets,25,5,10,PcaGrid,9,0.382086239049204
+b,+ 10% shifted source singlets,25,5,10,PcaGrid,10,0.279969342330302
+b,Doublets only,9,8,0,PcaGrid,1,0.10107131811602
+b,Doublets only,9,8,0,PcaGrid,2,0.00760106700736701
+b,Doublets only,9,8,0,PcaGrid,3,0.0961520310249547
+b,Doublets only,9,8,0,PcaGrid,4,0.108258580407844
+b,Doublets only,9,8,0,PcaGrid,5,0.10539301935318
+b,Doublets only,9,8,0,PcaGrid,6,0.0935748588539727
+b,Doublets only,9,8,0,PcaGrid,7,0.0223811128009891
+b,Doublets only,9,8,0,PcaGrid,8,0.102330641932521
+b,Doublets only,9,8,0,PcaGrid,9,0.190503334292002
+b,Doublets only,9,8,0,PcaGrid,10,0.100973849410097
+b,+ 2% shifted source singlets,26,8,2,PcaGrid,1,0.106140934941633
+b,+ 2% shifted source singlets,26,8,2,PcaGrid,2,0.00782355190387063
+b,+ 2% shifted source singlets,26,8,2,PcaGrid,3,0.105301516608732
+b,+ 2% shifted source singlets,26,8,2,PcaGrid,4,0.103823651555222
+b,+ 2% shifted source singlets,26,8,2,PcaGrid,5,0.102415539800165
+b,+ 2% shifted source singlets,26,8,2,PcaGrid,6,0.0975928365084323
+b,+ 2% shifted source singlets,26,8,2,PcaGrid,7,0.0140677792378177
+b,+ 2% shifted source singlets,26,8,2,PcaGrid,8,0.0125534104787058
+b,+ 2% shifted source singlets,26,8,2,PcaGrid,9,0.107790297310201
+b,+ 2% shifted source singlets,26,8,2,PcaGrid,10,0.102036159100862
+b,+ 10% shifted source singlets,27,8,10,PcaGrid,1,0.105202957533489
+b,+ 10% shifted source singlets,27,8,10,PcaGrid,2,0.00915149897072637
+b,+ 10% shifted source singlets,27,8,10,PcaGrid,3,0.18760031074058
+b,+ 10% shifted source singlets,27,8,10,PcaGrid,4,0.105795105850103
+b,+ 10% shifted source singlets,27,8,10,PcaGrid,5,0.105732687582691
+b,+ 10% shifted source singlets,27,8,10,PcaGrid,6,0.0971922280450223
+b,+ 10% shifted source singlets,27,8,10,PcaGrid,7,0.0221126527613211
+b,+ 10% shifted source singlets,27,8,10,PcaGrid,8,0.0199586823763129
+b,+ 10% shifted source singlets,27,8,10,PcaGrid,9,0.112924309199183
+b,+ 10% shifted source singlets,27,8,10,PcaGrid,10,0.0109156286078304
+b,Doublets only,11,15,0,PcaGrid,1,0.00869118741002366
+b,Doublets only,11,15,0,PcaGrid,2,0.0171400811054391
+b,Doublets only,11,15,0,PcaGrid,3,0.0149641818900845
+b,Doublets only,11,15,0,PcaGrid,4,0.0159455826614063
+b,Doublets only,11,15,0,PcaGrid,5,0.0164101674389987
+b,Doublets only,11,15,0,PcaGrid,6,0.00984993289714932
+b,Doublets only,11,15,0,PcaGrid,7,0.0113228682927863
+b,Doublets only,11,15,0,PcaGrid,8,0.0123260679420311
+b,Doublets only,11,15,0,PcaGrid,9,0.0146902759843259
+b,Doublets only,11,15,0,PcaGrid,10,0.0130105736971942
+b,+ 2% shifted source singlets,28,15,2,PcaGrid,1,0.010410837787581
+b,+ 2% shifted source singlets,28,15,2,PcaGrid,2,0.0119792098643574
+b,+ 2% shifted source singlets,28,15,2,PcaGrid,3,0.0131734112398085
+b,+ 2% shifted source singlets,28,15,2,PcaGrid,4,0.0153909876780829
+b,+ 2% shifted source singlets,28,15,2,PcaGrid,5,0.0156197783012096
+b,+ 2% shifted source singlets,28,15,2,PcaGrid,6,0.0141254843866088
+b,+ 2% shifted source singlets,28,15,2,PcaGrid,7,0.0105474761405194
+b,+ 2% shifted source singlets,28,15,2,PcaGrid,8,0.00925714554607044
+b,+ 2% shifted source singlets,28,15,2,PcaGrid,9,0.0204446870938705
+b,+ 2% shifted source singlets,28,15,2,PcaGrid,10,0.0126664761396867
+b,+ 10% shifted source singlets,29,15,10,PcaGrid,1,0.0114939113675298
+b,+ 10% shifted source singlets,29,15,10,PcaGrid,2,0.00878342480314534
+b,+ 10% shifted source singlets,29,15,10,PcaGrid,3,0.0118473546486265
+b,+ 10% shifted source singlets,29,15,10,PcaGrid,4,0.0221333489875985
+b,+ 10% shifted source singlets,29,15,10,PcaGrid,5,0.0137920315205553
+b,+ 10% shifted source singlets,29,15,10,PcaGrid,6,0.010310331390244
+b,+ 10% shifted source singlets,29,15,10,PcaGrid,7,0.00713919051430087
+b,+ 10% shifted source singlets,29,15,10,PcaGrid,8,0.0143135764645225
+b,+ 10% shifted source singlets,29,15,10,PcaGrid,9,0.0177258115040408
+b,+ 10% shifted source singlets,29,15,10,PcaGrid,10,0.0132752037727106
+b,Doublets only,7,2,0,PcaHubert,1,0.919731510917081
+b,Doublets only,7,2,0,PcaHubert,2,0.853957765249253
+b,Doublets only,7,2,0,PcaHubert,3,0.899967190090286
+b,Doublets only,7,2,0,PcaHubert,4,0.834819031398928
+b,Doublets only,7,2,0,PcaHubert,5,0.821499075437446
+b,Doublets only,7,2,0,PcaHubert,6,0.890859747426011
+b,Doublets only,7,2,0,PcaHubert,7,0.850766794394433
+b,Doublets only,7,2,0,PcaHubert,8,0.818812573997416
+b,Doublets only,7,2,0,PcaHubert,9,0.843764539480427
+b,Doublets only,7,2,0,PcaHubert,10,0.896286953560761
+b,+ 2% shifted source singlets,22,2,2,PcaHubert,1,0.84175912544208
+b,+ 2% shifted source singlets,22,2,2,PcaHubert,2,0.853769922949213
+b,+ 2% shifted source singlets,22,2,2,PcaHubert,3,0.843711660085996
+b,+ 2% shifted source singlets,22,2,2,PcaHubert,4,0.832782443351457
+b,+ 2% shifted source singlets,22,2,2,PcaHubert,5,0.825148165938369
+b,+ 2% shifted source singlets,22,2,2,PcaHubert,6,0.906482570609478
+b,+ 2% shifted source singlets,22,2,2,PcaHubert,7,0.815233171506085
+b,+ 2% shifted source singlets,22,2,2,PcaHubert,8,0.858742590633664
+b,+ 2% shifted source singlets,22,2,2,PcaHubert,9,0.827582242595659
+b,+ 2% shifted source singlets,22,2,2,PcaHubert,10,0.886075586456341
+b,+ 10% shifted source singlets,23,2,10,PcaHubert,1,0.877340886791282
+b,+ 10% shifted source singlets,23,2,10,PcaHubert,2,0.828848444988902
+b,+ 10% shifted source singlets,23,2,10,PcaHubert,3,0.893695237457534
+b,+ 10% shifted source singlets,23,2,10,PcaHubert,4,0.826033498576288
+b,+ 10% shifted source singlets,23,2,10,PcaHubert,5,0.808787574031393
+b,+ 10% shifted source singlets,23,2,10,PcaHubert,6,0.873017004047564
+b,+ 10% shifted source singlets,23,2,10,PcaHubert,7,0.833053713184314
+b,+ 10% shifted source singlets,23,2,10,PcaHubert,8,0.811799366464571
+b,+ 10% shifted source singlets,23,2,10,PcaHubert,9,0.842400120723561
+b,+ 10% shifted source singlets,23,2,10,PcaHubert,10,0.824061649620142
+b,Doublets only,8,5,0,PcaHubert,1,0.779097802315993
+b,Doublets only,8,5,0,PcaHubert,2,0.855474357264574
+b,Doublets only,8,5,0,PcaHubert,3,0.848226262560519
+b,Doublets only,8,5,0,PcaHubert,4,0.76154265708583
+b,Doublets only,8,5,0,PcaHubert,5,0.817163632969004
+b,Doublets only,8,5,0,PcaHubert,6,0.792563675685612
+b,Doublets only,8,5,0,PcaHubert,7,0.799837759252255
+b,Doublets only,8,5,0,PcaHubert,8,0.767341003994651
+b,Doublets only,8,5,0,PcaHubert,9,0.785844513935554
+b,Doublets only,8,5,0,PcaHubert,10,0.841495166166786
+b,+ 2% shifted source singlets,24,5,2,PcaHubert,1,0.79021386534215
+b,+ 2% shifted source singlets,24,5,2,PcaHubert,2,0.849621896063432
+b,+ 2% shifted source singlets,24,5,2,PcaHubert,3,0.84824938847573
+b,+ 2% shifted source singlets,24,5,2,PcaHubert,4,0.769928493643367
+b,+ 2% shifted source singlets,24,5,2,PcaHubert,5,0.816750566339453
+b,+ 2% shifted source singlets,24,5,2,PcaHubert,6,0.784868879352533
+b,+ 2% shifted source singlets,24,5,2,PcaHubert,7,0.786233650517795
+b,+ 2% shifted source singlets,24,5,2,PcaHubert,8,0.775458375504746
+b,+ 2% shifted source singlets,24,5,2,PcaHubert,9,0.760448006279353
+b,+ 2% shifted source singlets,24,5,2,PcaHubert,10,0.838529853478148
+b,+ 10% shifted source singlets,25,5,10,PcaHubert,1,0.79791966945137
+b,+ 10% shifted source singlets,25,5,10,PcaHubert,2,0.848986374815662
+b,+ 10% shifted source singlets,25,5,10,PcaHubert,3,0.815078226567779
+b,+ 10% shifted source singlets,25,5,10,PcaHubert,4,0.749705033926598
+b,+ 10% shifted source singlets,25,5,10,PcaHubert,5,0.821727776034929
+b,+ 10% shifted source singlets,25,5,10,PcaHubert,6,0.825591202841667
+b,+ 10% shifted source singlets,25,5,10,PcaHubert,7,0.795857606827141
+b,+ 10% shifted source singlets,25,5,10,PcaHubert,8,0.750903026898679
+b,+ 10% shifted source singlets,25,5,10,PcaHubert,9,0.761171632397197
+b,+ 10% shifted source singlets,25,5,10,PcaHubert,10,0.848510155686279
+b,Doublets only,9,8,0,PcaHubert,1,0.764826622693463
+b,Doublets only,9,8,0,PcaHubert,2,0.775149976896284
+b,Doublets only,9,8,0,PcaHubert,3,0.771476224302303
+b,Doublets only,9,8,0,PcaHubert,4,0.77461813073725
+b,Doublets only,9,8,0,PcaHubert,5,0.766963732832732
+b,Doublets only,9,8,0,PcaHubert,6,0.741540557493417
+b,Doublets only,9,8,0,PcaHubert,7,0.804195137011308
+b,Doublets only,9,8,0,PcaHubert,8,0.719848460811129
+b,Doublets only,9,8,0,PcaHubert,9,0.727115102616752
+b,Doublets only,9,8,0,PcaHubert,10,0.812199631100524
+b,+ 2% shifted source singlets,26,8,2,PcaHubert,1,0.756108563269301
+b,+ 2% shifted source singlets,26,8,2,PcaHubert,2,0.779104186734287
+b,+ 2% shifted source singlets,26,8,2,PcaHubert,3,0.796563708583908
+b,+ 2% shifted source singlets,26,8,2,PcaHubert,4,0.773198847917061
+b,+ 2% shifted source singlets,26,8,2,PcaHubert,5,0.73839160032639
+b,+ 2% shifted source singlets,26,8,2,PcaHubert,6,0.733278630810816
+b,+ 2% shifted source singlets,26,8,2,PcaHubert,7,0.795942193363297
+b,+ 2% shifted source singlets,26,8,2,PcaHubert,8,0.737355017830693
+b,+ 2% shifted source singlets,26,8,2,PcaHubert,9,0.732070139665118
+b,+ 2% shifted source singlets,26,8,2,PcaHubert,10,0.791652109384516
+b,+ 10% shifted source singlets,27,8,10,PcaHubert,1,0.728764859867736
+b,+ 10% shifted source singlets,27,8,10,PcaHubert,2,0.807193365253447
+b,+ 10% shifted source singlets,27,8,10,PcaHubert,3,0.782719806689612
+b,+ 10% shifted source singlets,27,8,10,PcaHubert,4,0.764492507625439
+b,+ 10% shifted source singlets,27,8,10,PcaHubert,5,0.737689865268593
+b,+ 10% shifted source singlets,27,8,10,PcaHubert,6,0.768016930091852
+b,+ 10% shifted source singlets,27,8,10,PcaHubert,7,0.786375252732536
+b,+ 10% shifted source singlets,27,8,10,PcaHubert,8,0.740033555236568
+b,+ 10% shifted source singlets,27,8,10,PcaHubert,9,0.728299130314437
+b,+ 10% shifted source singlets,27,8,10,PcaHubert,10,0.771564120571656
+b,Doublets only,11,15,0,PcaHubert,1,0.699352393922926
+b,Doublets only,11,15,0,PcaHubert,2,0.709651199541274
+b,Doublets only,11,15,0,PcaHubert,3,0.723647887352156
+b,Doublets only,11,15,0,PcaHubert,4,0.685521742172445
+b,Doublets only,11,15,0,PcaHubert,5,0.698593045217104
+b,Doublets only,11,15,0,PcaHubert,6,0.718973656407752
+b,Doublets only,11,15,0,PcaHubert,7,0.688720723701634
+b,Doublets only,11,15,0,PcaHubert,8,0.647293756814606
+b,Doublets only,11,15,0,PcaHubert,9,0.663137733567842
+b,Doublets only,11,15,0,PcaHubert,10,0.71868295784992
+b,+ 2% shifted source singlets,28,15,2,PcaHubert,1,0.670622803703445
+b,+ 2% shifted source singlets,28,15,2,PcaHubert,2,0.732583277323927
+b,+ 2% shifted source singlets,28,15,2,PcaHubert,3,0.725109310062472
+b,+ 2% shifted source singlets,28,15,2,PcaHubert,4,0.714595959088455
+b,+ 2% shifted source singlets,28,15,2,PcaHubert,5,0.699943308225093
+b,+ 2% shifted source singlets,28,15,2,PcaHubert,6,0.715802751073921
+b,+ 2% shifted source singlets,28,15,2,PcaHubert,7,0.697515193190339
+b,+ 2% shifted source singlets,28,15,2,PcaHubert,8,0.669859289018461
+b,+ 2% shifted source singlets,28,15,2,PcaHubert,9,0.648218242141039
+b,+ 2% shifted source singlets,28,15,2,PcaHubert,10,0.731137545583961
+b,+ 10% shifted source singlets,29,15,10,PcaHubert,1,0.693985145824515
+b,+ 10% shifted source singlets,29,15,10,PcaHubert,2,0.727005546779087
+b,+ 10% shifted source singlets,29,15,10,PcaHubert,3,0.746813331192275
+b,+ 10% shifted source singlets,29,15,10,PcaHubert,4,0.698660477561953
+b,+ 10% shifted source singlets,29,15,10,PcaHubert,5,0.699440143734513
+b,+ 10% shifted source singlets,29,15,10,PcaHubert,6,0.717716121359833
+b,+ 10% shifted source singlets,29,15,10,PcaHubert,7,0.682735071684688
+b,+ 10% shifted source singlets,29,15,10,PcaHubert,8,0.668229020860596
+b,+ 10% shifted source singlets,29,15,10,PcaHubert,9,0.67147174263104
+b,+ 10% shifted source singlets,29,15,10,PcaHubert,10,0.724230567431523
+b,Doublets only,7,2,0,PCP,1,0.949898299550066
+b,Doublets only,7,2,0,PCP,2,0.976220392218721
+b,Doublets only,7,2,0,PCP,3,0.920241715751189
+b,Doublets only,7,2,0,PCP,4,0.92034408003143
+b,Doublets only,7,2,0,PCP,5,0.973268295613717
+b,Doublets only,7,2,0,PCP,6,0.968700734455826
+b,Doublets only,7,2,0,PCP,7,0.956627705918572
+b,Doublets only,7,2,0,PCP,8,0.964282929827077
+b,Doublets only,7,2,0,PCP,9,0.957394990042233
+b,Doublets only,7,2,0,PCP,10,0.979393347668159
+b,+ 2% shifted source singlets,22,2,2,PCP,1,0.945295339721731
+b,+ 2% shifted source singlets,22,2,2,PCP,2,0.974053045730666
+b,+ 2% shifted source singlets,22,2,2,PCP,3,0.929568981740948
+b,+ 2% shifted source singlets,22,2,2,PCP,4,0.921225975047272
+b,+ 2% shifted source singlets,22,2,2,PCP,5,0.97354174345481
+b,+ 2% shifted source singlets,22,2,2,PCP,6,0.965973827248424
+b,+ 2% shifted source singlets,22,2,2,PCP,7,0.953838959722136
+b,+ 2% shifted source singlets,22,2,2,PCP,8,0.964126760389523
+b,+ 2% shifted source singlets,22,2,2,PCP,9,0.9593905909949
+b,+ 2% shifted source singlets,22,2,2,PCP,10,0.978217518641001
+b,+ 10% shifted source singlets,23,2,10,PCP,1,0.946414263711544
+b,+ 10% shifted source singlets,23,2,10,PCP,2,0.975467417744761
+b,+ 10% shifted source singlets,23,2,10,PCP,3,0.902324629854746
+b,+ 10% shifted source singlets,23,2,10,PCP,4,0.925149545366784
+b,+ 10% shifted source singlets,23,2,10,PCP,5,0.970724904512221
+b,+ 10% shifted source singlets,23,2,10,PCP,6,0.958071227093171
+b,+ 10% shifted source singlets,23,2,10,PCP,7,0.94077026461658
+b,+ 10% shifted source singlets,23,2,10,PCP,8,0.951677915963861
+b,+ 10% shifted source singlets,23,2,10,PCP,9,0.957587436754383
+b,+ 10% shifted source singlets,23,2,10,PCP,10,0.977311615162515
+b,Doublets only,8,5,0,PCP,1,0.95876444230188
+b,Doublets only,8,5,0,PCP,2,0.924130383468325
+b,Doublets only,8,5,0,PCP,3,0.848679923255025
+b,Doublets only,8,5,0,PCP,4,0.894257447877129
+b,Doublets only,8,5,0,PCP,5,0.946918677567771
+b,Doublets only,8,5,0,PCP,6,0.901909081062905
+b,Doublets only,8,5,0,PCP,7,0.897221055004232
+b,Doublets only,8,5,0,PCP,8,0.911633398531081
+b,Doublets only,8,5,0,PCP,9,0.905634354558872
+b,Doublets only,8,5,0,PCP,10,0.918450532389896
+b,+ 2% shifted source singlets,24,5,2,PCP,1,0.956484518013186
+b,+ 2% shifted source singlets,24,5,2,PCP,2,0.926062506971887
+b,+ 2% shifted source singlets,24,5,2,PCP,3,0.852528874273539
+b,+ 2% shifted source singlets,24,5,2,PCP,4,0.899835778602801
+b,+ 2% shifted source singlets,24,5,2,PCP,5,0.94572660574013
+b,+ 2% shifted source singlets,24,5,2,PCP,6,0.904102839333785
+b,+ 2% shifted source singlets,24,5,2,PCP,7,0.898411320104035
+b,+ 2% shifted source singlets,24,5,2,PCP,8,0.90596799872776
+b,+ 2% shifted source singlets,24,5,2,PCP,9,0.918646955142689
+b,+ 2% shifted source singlets,24,5,2,PCP,10,0.915375943648178
+b,+ 10% shifted source singlets,25,5,10,PCP,1,0.953229488757574
+b,+ 10% shifted source singlets,25,5,10,PCP,2,0.922936388629791
+b,+ 10% shifted source singlets,25,5,10,PCP,3,0.811358484922755
+b,+ 10% shifted source singlets,25,5,10,PCP,4,0.880696495589723
+b,+ 10% shifted source singlets,25,5,10,PCP,5,0.943260099983391
+b,+ 10% shifted source singlets,25,5,10,PCP,6,0.896324313739006
+b,+ 10% shifted source singlets,25,5,10,PCP,7,0.87511607017498
+b,+ 10% shifted source singlets,25,5,10,PCP,8,0.870891876991899
+b,+ 10% shifted source singlets,25,5,10,PCP,9,0.914320899927346
+b,+ 10% shifted source singlets,25,5,10,PCP,10,0.915150088498941
+b,Doublets only,9,8,0,PCP,1,0.920553329047634
+b,Doublets only,9,8,0,PCP,2,0.902113841067711
+b,Doublets only,9,8,0,PCP,3,0.884366127663761
+b,Doublets only,9,8,0,PCP,4,0.858706258149208
+b,Doublets only,9,8,0,PCP,5,0.884766906863954
+b,Doublets only,9,8,0,PCP,6,0.92231043703241
+b,Doublets only,9,8,0,PCP,7,0.893303667488166
+b,Doublets only,9,8,0,PCP,8,0.898893203757569
+b,Doublets only,9,8,0,PCP,9,0.878095584402832
+b,Doublets only,9,8,0,PCP,10,0.842358783334273
+b,+ 2% shifted source singlets,26,8,2,PCP,1,0.920341622853924
+b,+ 2% shifted source singlets,26,8,2,PCP,2,0.904180777046625
+b,+ 2% shifted source singlets,26,8,2,PCP,3,0.882808917478424
+b,+ 2% shifted source singlets,26,8,2,PCP,4,0.857408424718359
+b,+ 2% shifted source singlets,26,8,2,PCP,5,0.899053806937427
+b,+ 2% shifted source singlets,26,8,2,PCP,6,0.922154797559475
+b,+ 2% shifted source singlets,26,8,2,PCP,7,0.890708256354798
+b,+ 2% shifted source singlets,26,8,2,PCP,8,0.893111187758658
+b,+ 2% shifted source singlets,26,8,2,PCP,9,0.885765431190263
+b,+ 2% shifted source singlets,26,8,2,PCP,10,0.840428992873616
+b,+ 10% shifted source singlets,27,8,10,PCP,1,0.915854507351415
+b,+ 10% shifted source singlets,27,8,10,PCP,2,0.901956328284776
+b,+ 10% shifted source singlets,27,8,10,PCP,3,0.87777921115495
+b,+ 10% shifted source singlets,27,8,10,PCP,4,0.853235080900435
+b,+ 10% shifted source singlets,27,8,10,PCP,5,0.89658184088705
+b,+ 10% shifted source singlets,27,8,10,PCP,6,0.919056502761166
+b,+ 10% shifted source singlets,27,8,10,PCP,7,0.875031282284776
+b,+ 10% shifted source singlets,27,8,10,PCP,8,0.864428190983454
+b,+ 10% shifted source singlets,27,8,10,PCP,9,0.878804893166638
+b,+ 10% shifted source singlets,27,8,10,PCP,10,0.8440156676449
+b,Doublets only,11,15,0,PCP,1,0.852627428549563
+b,Doublets only,11,15,0,PCP,2,0.764935848798362
+b,Doublets only,11,15,0,PCP,3,0.774973567264872
+b,Doublets only,11,15,0,PCP,4,0.843156103947855
+b,Doublets only,11,15,0,PCP,5,0.826721260799713
+b,Doublets only,11,15,0,PCP,6,0.864808584590108
+b,Doublets only,11,15,0,PCP,7,0.88088575134364
+b,Doublets only,11,15,0,PCP,8,0.786942973794238
+b,Doublets only,11,15,0,PCP,9,0.817398692687122
+b,Doublets only,11,15,0,PCP,10,0.758773981284029
+b,+ 2% shifted source singlets,28,15,2,PCP,1,0.853348520894482
+b,+ 2% shifted source singlets,28,15,2,PCP,2,0.76705944532114
+b,+ 2% shifted source singlets,28,15,2,PCP,3,0.773357871186393
+b,+ 2% shifted source singlets,28,15,2,PCP,4,0.842147197059109
+b,+ 2% shifted source singlets,28,15,2,PCP,5,0.81734379028901
+b,+ 2% shifted source singlets,28,15,2,PCP,6,0.865274604813089
+b,+ 2% shifted source singlets,28,15,2,PCP,7,0.879589729879177
+b,+ 2% shifted source singlets,28,15,2,PCP,8,0.799593205566183
+b,+ 2% shifted source singlets,28,15,2,PCP,9,0.812858849471291
+b,+ 2% shifted source singlets,28,15,2,PCP,10,0.758616449754335
+b,+ 10% shifted source singlets,29,15,10,PCP,1,0.853248701613183
+b,+ 10% shifted source singlets,29,15,10,PCP,2,0.757451617715672
+b,+ 10% shifted source singlets,29,15,10,PCP,3,0.77115446075505
+b,+ 10% shifted source singlets,29,15,10,PCP,4,0.83910716531872
+b,+ 10% shifted source singlets,29,15,10,PCP,5,0.809031105197102
+b,+ 10% shifted source singlets,29,15,10,PCP,6,0.863259633187405
+b,+ 10% shifted source singlets,29,15,10,PCP,7,0.871403897300362
+b,+ 10% shifted source singlets,29,15,10,PCP,8,0.793105433612946
+b,+ 10% shifted source singlets,29,15,10,PCP,9,0.810828433655894
+b,+ 10% shifted source singlets,29,15,10,PCP,10,0.763665416146231
+b,Doublets only,7,2,0,K's tau,1,0.872566718142962
+b,Doublets only,7,2,0,K's tau,2,0.856440858537556
+b,Doublets only,7,2,0,K's tau,3,0.873158386219927
+b,Doublets only,7,2,0,K's tau,4,0.922411658259695
+b,Doublets only,7,2,0,K's tau,5,0.903798643440155
+b,Doublets only,7,2,0,K's tau,6,0.933797370448146
+b,Doublets only,7,2,0,K's tau,7,0.878955187945484
+b,Doublets only,7,2,0,K's tau,8,0.947165623820282
+b,Doublets only,7,2,0,K's tau,9,0.914035375701659
+b,Doublets only,7,2,0,K's tau,10,0.953592483193081
+b,+ 2% shifted source singlets,22,2,2,K's tau,1,0.866536746574236
+b,+ 2% shifted source singlets,22,2,2,K's tau,2,0.858686498833254
+b,+ 2% shifted source singlets,22,2,2,K's tau,3,0.894040479798467
+b,+ 2% shifted source singlets,22,2,2,K's tau,4,0.921402374253411
+b,+ 2% shifted source singlets,22,2,2,K's tau,5,0.906662337552648
+b,+ 2% shifted source singlets,22,2,2,K's tau,6,0.933371239735231
+b,+ 2% shifted source singlets,22,2,2,K's tau,7,0.88430141039934
+b,+ 2% shifted source singlets,22,2,2,K's tau,8,0.948110995191786
+b,+ 2% shifted source singlets,22,2,2,K's tau,9,0.914542933005914
+b,+ 2% shifted source singlets,22,2,2,K's tau,10,0.957556628640603
+b,+ 10% shifted source singlets,23,2,10,K's tau,1,0.888185492691682
+b,+ 10% shifted source singlets,23,2,10,K's tau,2,0.853323267306897
+b,+ 10% shifted source singlets,23,2,10,K's tau,3,0.88671613677821
+b,+ 10% shifted source singlets,23,2,10,K's tau,4,0.925298894678999
+b,+ 10% shifted source singlets,23,2,10,K's tau,5,0.902469615160265
+b,+ 10% shifted source singlets,23,2,10,K's tau,6,0.935745808082601
+b,+ 10% shifted source singlets,23,2,10,K's tau,7,0.902994951074029
+b,+ 10% shifted source singlets,23,2,10,K's tau,8,0.948560101820757
+b,+ 10% shifted source singlets,23,2,10,K's tau,9,0.911737369963136
+b,+ 10% shifted source singlets,23,2,10,K's tau,10,0.945209694696516
+b,Doublets only,8,5,0,K's tau,1,0.842113506014082
+b,Doublets only,8,5,0,K's tau,2,0.810780102417518
+b,Doublets only,8,5,0,K's tau,3,0.818063113748655
+b,Doublets only,8,5,0,K's tau,4,0.826921582111926
+b,Doublets only,8,5,0,K's tau,5,0.794068277735516
+b,Doublets only,8,5,0,K's tau,6,0.882525452849722
+b,Doublets only,8,5,0,K's tau,7,0.776787250072739
+b,Doublets only,8,5,0,K's tau,8,0.885089365798449
+b,Doublets only,8,5,0,K's tau,9,0.830075001119053
+b,Doublets only,8,5,0,K's tau,10,0.857113127674352
+b,+ 2% shifted source singlets,24,5,2,K's tau,1,0.838833804009715
+b,+ 2% shifted source singlets,24,5,2,K's tau,2,0.808832999523315
+b,+ 2% shifted source singlets,24,5,2,K's tau,3,0.82120306231702
+b,+ 2% shifted source singlets,24,5,2,K's tau,4,0.826883482258199
+b,+ 2% shifted source singlets,24,5,2,K's tau,5,0.796510598884345
+b,+ 2% shifted source singlets,24,5,2,K's tau,6,0.883317838537461
+b,+ 2% shifted source singlets,24,5,2,K's tau,7,0.803784303068069
+b,+ 2% shifted source singlets,24,5,2,K's tau,8,0.88148397426872
+b,+ 2% shifted source singlets,24,5,2,K's tau,9,0.829955261482004
+b,+ 2% shifted source singlets,24,5,2,K's tau,10,0.858804689104092
+b,+ 10% shifted source singlets,25,5,10,K's tau,1,0.837957551999899
+b,+ 10% shifted source singlets,25,5,10,K's tau,2,0.804736510002802
+b,+ 10% shifted source singlets,25,5,10,K's tau,3,0.81377562860972
+b,+ 10% shifted source singlets,25,5,10,K's tau,4,0.826878892217092
+b,+ 10% shifted source singlets,25,5,10,K's tau,5,0.794222651871419
+b,+ 10% shifted source singlets,25,5,10,K's tau,6,0.880764602858586
+b,+ 10% shifted source singlets,25,5,10,K's tau,7,0.780229199491744
+b,+ 10% shifted source singlets,25,5,10,K's tau,8,0.887682143960282
+b,+ 10% shifted source singlets,25,5,10,K's tau,9,0.824261774787071
+b,+ 10% shifted source singlets,25,5,10,K's tau,10,0.855234469821433
+b,Doublets only,9,8,0,K's tau,1,0.801105529051985
+b,Doublets only,9,8,0,K's tau,2,0.779388432827643
+b,Doublets only,9,8,0,K's tau,3,0.82388440833426
+b,Doublets only,9,8,0,K's tau,4,0.780269437736698
+b,Doublets only,9,8,0,K's tau,5,0.764963089061191
+b,Doublets only,9,8,0,K's tau,6,0.792969502083386
+b,Doublets only,9,8,0,K's tau,7,0.802642584798529
+b,Doublets only,9,8,0,K's tau,8,0.770544479173784
+b,Doublets only,9,8,0,K's tau,9,0.792324038059687
+b,Doublets only,9,8,0,K's tau,10,0.777257983623008
+b,+ 2% shifted source singlets,26,8,2,K's tau,1,0.801167762365733
+b,+ 2% shifted source singlets,26,8,2,K's tau,2,0.779141313243788
+b,+ 2% shifted source singlets,26,8,2,K's tau,3,0.822817247596621
+b,+ 2% shifted source singlets,26,8,2,K's tau,4,0.781974999195391
+b,+ 2% shifted source singlets,26,8,2,K's tau,5,0.766348763701593
+b,+ 2% shifted source singlets,26,8,2,K's tau,6,0.786277996322358
+b,+ 2% shifted source singlets,26,8,2,K's tau,7,0.804432557458376
+b,+ 2% shifted source singlets,26,8,2,K's tau,8,0.771205100466372
+b,+ 2% shifted source singlets,26,8,2,K's tau,9,0.789450855216198
+b,+ 2% shifted source singlets,26,8,2,K's tau,10,0.777907636516398
+b,+ 10% shifted source singlets,27,8,10,K's tau,1,0.773100230241098
+b,+ 10% shifted source singlets,27,8,10,K's tau,2,0.780062968277536
+b,+ 10% shifted source singlets,27,8,10,K's tau,3,0.823705738242854
+b,+ 10% shifted source singlets,27,8,10,K's tau,4,0.785730655195825
+b,+ 10% shifted source singlets,27,8,10,K's tau,5,0.760832552341669
+b,+ 10% shifted source singlets,27,8,10,K's tau,6,0.786539895705973
+b,+ 10% shifted source singlets,27,8,10,K's tau,7,0.79648182589878
+b,+ 10% shifted source singlets,27,8,10,K's tau,8,0.779014806004701
+b,+ 10% shifted source singlets,27,8,10,K's tau,9,0.790397451761617
+b,+ 10% shifted source singlets,27,8,10,K's tau,10,0.771551502912717
+b,Doublets only,11,15,0,K's tau,1,0.695275961703123
+b,Doublets only,11,15,0,K's tau,2,0.710652800903619
+b,Doublets only,11,15,0,K's tau,3,0.720833690860246
+b,Doublets only,11,15,0,K's tau,4,0.696341443465252
+b,Doublets only,11,15,0,K's tau,5,0.69074092633136
+b,Doublets only,11,15,0,K's tau,6,0.684004854826268
+b,Doublets only,11,15,0,K's tau,7,0.741570513684914
+b,Doublets only,11,15,0,K's tau,8,0.686582430652775
+b,Doublets only,11,15,0,K's tau,9,0.703269737156121
+b,Doublets only,11,15,0,K's tau,10,0.732894322405726
+b,+ 2% shifted source singlets,28,15,2,K's tau,1,0.694790619435869
+b,+ 2% shifted source singlets,28,15,2,K's tau,2,0.713492208194263
+b,+ 2% shifted source singlets,28,15,2,K's tau,3,0.720148133486915
+b,+ 2% shifted source singlets,28,15,2,K's tau,4,0.695392523487291
+b,+ 2% shifted source singlets,28,15,2,K's tau,5,0.68993195293862
+b,+ 2% shifted source singlets,28,15,2,K's tau,6,0.684428555156401
+b,+ 2% shifted source singlets,28,15,2,K's tau,7,0.734845515843092
+b,+ 2% shifted source singlets,28,15,2,K's tau,8,0.685659203282919
+b,+ 2% shifted source singlets,28,15,2,K's tau,9,0.701102278341853
+b,+ 2% shifted source singlets,28,15,2,K's tau,10,0.732989030036172
+b,+ 10% shifted source singlets,29,15,10,K's tau,1,0.708599055417976
+b,+ 10% shifted source singlets,29,15,10,K's tau,2,0.710456926096394
+b,+ 10% shifted source singlets,29,15,10,K's tau,3,0.715549499482069
+b,+ 10% shifted source singlets,29,15,10,K's tau,4,0.691078492756657
+b,+ 10% shifted source singlets,29,15,10,K's tau,5,0.683789328714463
+b,+ 10% shifted source singlets,29,15,10,K's tau,6,0.685378661339654
+b,+ 10% shifted source singlets,29,15,10,K's tau,7,0.726592104712557
+b,+ 10% shifted source singlets,29,15,10,K's tau,8,0.686202625299491
+b,+ 10% shifted source singlets,29,15,10,K's tau,9,0.692425573477237
+b,+ 10% shifted source singlets,29,15,10,K's tau,10,0.72940567798965
+b,Doublets only,7,2,0,Winsor,1,0.95975639258751
+b,Doublets only,7,2,0,Winsor,2,0.945771391913309
+b,Doublets only,7,2,0,Winsor,3,0.926794393114456
+b,Doublets only,7,2,0,Winsor,4,0.967634744347869
+b,Doublets only,7,2,0,Winsor,5,0.943529676561381
+b,Doublets only,7,2,0,Winsor,6,0.957938154969098
+b,Doublets only,7,2,0,Winsor,7,0.956753660200934
+b,Doublets only,7,2,0,Winsor,8,0.953453005060473
+b,Doublets only,7,2,0,Winsor,9,0.926714845447005
+b,Doublets only,7,2,0,Winsor,10,0.946274644605709
+b,+ 2% shifted source singlets,22,2,2,Winsor,1,0.945680279901703
+b,+ 2% shifted source singlets,22,2,2,Winsor,2,0.943063012189469
+b,+ 2% shifted source singlets,22,2,2,Winsor,3,0.932483082028391
+b,+ 2% shifted source singlets,22,2,2,Winsor,4,0.966195551335706
+b,+ 2% shifted source singlets,22,2,2,Winsor,5,0.946323674161426
+b,+ 2% shifted source singlets,22,2,2,Winsor,6,0.959618515710066
+b,+ 2% shifted source singlets,22,2,2,Winsor,7,0.959709332019813
+b,+ 2% shifted source singlets,22,2,2,Winsor,8,0.955933455484365
+b,+ 2% shifted source singlets,22,2,2,Winsor,9,0.927987936661559
+b,+ 2% shifted source singlets,22,2,2,Winsor,10,0.958111468802184
+b,+ 10% shifted source singlets,23,2,10,Winsor,1,0.950237464038367
+b,+ 10% shifted source singlets,23,2,10,Winsor,2,0.929276056957059
+b,+ 10% shifted source singlets,23,2,10,Winsor,3,0.89399530251541
+b,+ 10% shifted source singlets,23,2,10,Winsor,4,0.962305799800697
+b,+ 10% shifted source singlets,23,2,10,Winsor,5,0.930221634571508
+b,+ 10% shifted source singlets,23,2,10,Winsor,6,0.958130022694179
+b,+ 10% shifted source singlets,23,2,10,Winsor,7,0.93120559090779
+b,+ 10% shifted source singlets,23,2,10,Winsor,8,0.957050214444373
+b,+ 10% shifted source singlets,23,2,10,Winsor,9,0.931831477464436
+b,+ 10% shifted source singlets,23,2,10,Winsor,10,0.960407203651265
+b,Doublets only,8,5,0,Winsor,1,0.908600271959131
+b,Doublets only,8,5,0,Winsor,2,0.83960594823351
+b,Doublets only,8,5,0,Winsor,3,0.872639760881464
+b,Doublets only,8,5,0,Winsor,4,0.885027452937748
+b,Doublets only,8,5,0,Winsor,5,0.813254603110928
+b,Doublets only,8,5,0,Winsor,6,0.907530403394878
+b,Doublets only,8,5,0,Winsor,7,0.861527989831468
+b,Doublets only,8,5,0,Winsor,8,0.925353165375798
+b,Doublets only,8,5,0,Winsor,9,0.893954079604517
+b,Doublets only,8,5,0,Winsor,10,0.883903873368601
+b,+ 2% shifted source singlets,24,5,2,Winsor,1,0.905989671774499
+b,+ 2% shifted source singlets,24,5,2,Winsor,2,0.833658172178913
+b,+ 2% shifted source singlets,24,5,2,Winsor,3,0.869609283495671
+b,+ 2% shifted source singlets,24,5,2,Winsor,4,0.882909732715235
+b,+ 2% shifted source singlets,24,5,2,Winsor,5,0.805800158532724
+b,+ 2% shifted source singlets,24,5,2,Winsor,6,0.91000723594956
+b,+ 2% shifted source singlets,24,5,2,Winsor,7,0.862590874734603
+b,+ 2% shifted source singlets,24,5,2,Winsor,8,0.924921058542438
+b,+ 2% shifted source singlets,24,5,2,Winsor,9,0.893272947353065
+b,+ 2% shifted source singlets,24,5,2,Winsor,10,0.89962156242485
+b,+ 10% shifted source singlets,25,5,10,Winsor,1,0.909204729341049
+b,+ 10% shifted source singlets,25,5,10,Winsor,2,0.843587990866792
+b,+ 10% shifted source singlets,25,5,10,Winsor,3,0.841245547404968
+b,+ 10% shifted source singlets,25,5,10,Winsor,4,0.876331766304663
+b,+ 10% shifted source singlets,25,5,10,Winsor,5,0.809121474624109
+b,+ 10% shifted source singlets,25,5,10,Winsor,6,0.919458931496435
+b,+ 10% shifted source singlets,25,5,10,Winsor,7,0.851883038719389
+b,+ 10% shifted source singlets,25,5,10,Winsor,8,0.925086418148153
+b,+ 10% shifted source singlets,25,5,10,Winsor,9,0.887425354734411
+b,+ 10% shifted source singlets,25,5,10,Winsor,10,0.897991765792141
+b,Doublets only,9,8,0,Winsor,1,0.874297719057572
+b,Doublets only,9,8,0,Winsor,2,0.83266082811922
+b,Doublets only,9,8,0,Winsor,3,0.862614598305219
+b,Doublets only,9,8,0,Winsor,4,0.857836215042181
+b,Doublets only,9,8,0,Winsor,5,0.813959671749971
+b,Doublets only,9,8,0,Winsor,6,0.858748934323529
+b,Doublets only,9,8,0,Winsor,7,0.826523486956415
+b,Doublets only,9,8,0,Winsor,8,0.860466626277637
+b,Doublets only,9,8,0,Winsor,9,0.862434239390998
+b,Doublets only,9,8,0,Winsor,10,0.866075474305226
+b,+ 2% shifted source singlets,26,8,2,Winsor,1,0.862411014735712
+b,+ 2% shifted source singlets,26,8,2,Winsor,2,0.836584097817784
+b,+ 2% shifted source singlets,26,8,2,Winsor,3,0.873693551541025
+b,+ 2% shifted source singlets,26,8,2,Winsor,4,0.856569398500387
+b,+ 2% shifted source singlets,26,8,2,Winsor,5,0.819664000960106
+b,+ 2% shifted source singlets,26,8,2,Winsor,6,0.8578456335343
+b,+ 2% shifted source singlets,26,8,2,Winsor,7,0.87224400161987
+b,+ 2% shifted source singlets,26,8,2,Winsor,8,0.859688091258785
+b,+ 2% shifted source singlets,26,8,2,Winsor,9,0.854458435763938
+b,+ 2% shifted source singlets,26,8,2,Winsor,10,0.874279588833147
+b,+ 10% shifted source singlets,27,8,10,Winsor,1,0.872330540417766
+b,+ 10% shifted source singlets,27,8,10,Winsor,2,0.841616082017523
+b,+ 10% shifted source singlets,27,8,10,Winsor,3,0.892075432352236
+b,+ 10% shifted source singlets,27,8,10,Winsor,4,0.853676421431365
+b,+ 10% shifted source singlets,27,8,10,Winsor,5,0.792237222406386
+b,+ 10% shifted source singlets,27,8,10,Winsor,6,0.86203719143299
+b,+ 10% shifted source singlets,27,8,10,Winsor,7,0.803346372061555
+b,+ 10% shifted source singlets,27,8,10,Winsor,8,0.857081276935996
+b,+ 10% shifted source singlets,27,8,10,Winsor,9,0.878492050746906
+b,+ 10% shifted source singlets,27,8,10,Winsor,10,0.860109829398846
+b,Doublets only,11,15,0,Winsor,1,0.764721482606389
+b,Doublets only,11,15,0,Winsor,2,0.76597985259126
+b,Doublets only,11,15,0,Winsor,3,0.780224818405339
+b,Doublets only,11,15,0,Winsor,4,0.812303568214454
+b,Doublets only,11,15,0,Winsor,5,0.755193377185258
+b,Doublets only,11,15,0,Winsor,6,0.798304500715186
+b,Doublets only,11,15,0,Winsor,7,0.783209811316933
+b,Doublets only,11,15,0,Winsor,8,0.774213895707965
+b,Doublets only,11,15,0,Winsor,9,0.803981375617003
+b,Doublets only,11,15,0,Winsor,10,0.79429553953091
+b,+ 2% shifted source singlets,28,15,2,Winsor,1,0.763678980513372
+b,+ 2% shifted source singlets,28,15,2,Winsor,2,0.768474848921653
+b,+ 2% shifted source singlets,28,15,2,Winsor,3,0.781969353961527
+b,+ 2% shifted source singlets,28,15,2,Winsor,4,0.810189370571845
+b,+ 2% shifted source singlets,28,15,2,Winsor,5,0.75140164537225
+b,+ 2% shifted source singlets,28,15,2,Winsor,6,0.800622177232503
+b,+ 2% shifted source singlets,28,15,2,Winsor,7,0.77595462436101
+b,+ 2% shifted source singlets,28,15,2,Winsor,8,0.77590613543904
+b,+ 2% shifted source singlets,28,15,2,Winsor,9,0.803656671771124
+b,+ 2% shifted source singlets,28,15,2,Winsor,10,0.793018070600615
+b,+ 10% shifted source singlets,29,15,10,Winsor,1,0.771390351720551
+b,+ 10% shifted source singlets,29,15,10,Winsor,2,0.754905037103236
+b,+ 10% shifted source singlets,29,15,10,Winsor,3,0.770052540045256
+b,+ 10% shifted source singlets,29,15,10,Winsor,4,0.793342650276594
+b,+ 10% shifted source singlets,29,15,10,Winsor,5,0.739638563947334
+b,+ 10% shifted source singlets,29,15,10,Winsor,6,0.802833261843501
+b,+ 10% shifted source singlets,29,15,10,Winsor,7,0.784564395480734
+b,+ 10% shifted source singlets,29,15,10,Winsor,8,0.778598270035439
+b,+ 10% shifted source singlets,29,15,10,Winsor,9,0.800172536277308
+b,+ 10% shifted source singlets,29,15,10,Winsor,10,0.776745535313585
+b,Doublets only,7,2,0,Quad,1,0.958622582757986
+b,Doublets only,7,2,0,Quad,2,0.946776899331892
+b,Doublets only,7,2,0,Quad,3,0.935982284584949
+b,Doublets only,7,2,0,Quad,4,0.966012317432106
+b,Doublets only,7,2,0,Quad,5,0.944038294626326
+b,Doublets only,7,2,0,Quad,6,0.955926218206393
+b,Doublets only,7,2,0,Quad,7,0.88136729287538
+b,Doublets only,7,2,0,Quad,8,0.963693621890161
+b,Doublets only,7,2,0,Quad,9,0.930966123631336
+b,Doublets only,7,2,0,Quad,10,0.936356715112686
+b,+ 2% shifted source singlets,22,2,2,Quad,1,0.945202152499562
+b,+ 2% shifted source singlets,22,2,2,Quad,2,0.946058410662023
+b,+ 2% shifted source singlets,22,2,2,Quad,3,0.935856891335671
+b,+ 2% shifted source singlets,22,2,2,Quad,4,0.964387075451027
+b,+ 2% shifted source singlets,22,2,2,Quad,5,0.944287469188577
+b,+ 2% shifted source singlets,22,2,2,Quad,6,0.957264695770219
+b,+ 2% shifted source singlets,22,2,2,Quad,7,0.873208438122221
+b,+ 2% shifted source singlets,22,2,2,Quad,8,0.963575550844427
+b,+ 2% shifted source singlets,22,2,2,Quad,9,0.931357232061544
+b,+ 2% shifted source singlets,22,2,2,Quad,10,0.948044419843588
+b,+ 10% shifted source singlets,23,2,10,Quad,1,0.948047532666045
+b,+ 10% shifted source singlets,23,2,10,Quad,2,0.906668134500731
+b,+ 10% shifted source singlets,23,2,10,Quad,3,0.900218407746376
+b,+ 10% shifted source singlets,23,2,10,Quad,4,0.961320989960389
+b,+ 10% shifted source singlets,23,2,10,Quad,5,0.941069620732837
+b,+ 10% shifted source singlets,23,2,10,Quad,6,0.957588256979055
+b,+ 10% shifted source singlets,23,2,10,Quad,7,0.923342092306355
+b,+ 10% shifted source singlets,23,2,10,Quad,8,0.965371903113623
+b,+ 10% shifted source singlets,23,2,10,Quad,9,0.935489788414582
+b,+ 10% shifted source singlets,23,2,10,Quad,10,0.945991370790316
+b,Doublets only,8,5,0,Quad,1,0.910642934949118
+b,Doublets only,8,5,0,Quad,2,0.833817417487339
+b,Doublets only,8,5,0,Quad,3,0.882338152120427
+b,Doublets only,8,5,0,Quad,4,0.884077418333547
+b,Doublets only,8,5,0,Quad,5,0.801567357454513
+b,Doublets only,8,5,0,Quad,6,0.905945332393153
+b,Doublets only,8,5,0,Quad,7,0.848941928669188
+b,Doublets only,8,5,0,Quad,8,0.923219591830812
+b,Doublets only,8,5,0,Quad,9,0.882690688738691
+b,Doublets only,8,5,0,Quad,10,0.874385903714405
+b,+ 2% shifted source singlets,24,5,2,Quad,1,0.908097985117814
+b,+ 2% shifted source singlets,24,5,2,Quad,2,0.834410217520382
+b,+ 2% shifted source singlets,24,5,2,Quad,3,0.881854339534888
+b,+ 2% shifted source singlets,24,5,2,Quad,4,0.882345202248663
+b,+ 2% shifted source singlets,24,5,2,Quad,5,0.803427704786384
+b,+ 2% shifted source singlets,24,5,2,Quad,6,0.90830732369173
+b,+ 2% shifted source singlets,24,5,2,Quad,7,0.845265678950496
+b,+ 2% shifted source singlets,24,5,2,Quad,8,0.922511622431804
+b,+ 2% shifted source singlets,24,5,2,Quad,9,0.881835737140609
+b,+ 2% shifted source singlets,24,5,2,Quad,10,0.887878828151203
+b,+ 10% shifted source singlets,25,5,10,Quad,1,0.911561713061094
+b,+ 10% shifted source singlets,25,5,10,Quad,2,0.83494449184423
+b,+ 10% shifted source singlets,25,5,10,Quad,3,0.856736235252452
+b,+ 10% shifted source singlets,25,5,10,Quad,4,0.868933183231537
+b,+ 10% shifted source singlets,25,5,10,Quad,5,0.796669822895008
+b,+ 10% shifted source singlets,25,5,10,Quad,6,0.917105832320783
+b,+ 10% shifted source singlets,25,5,10,Quad,7,0.842018837138978
+b,+ 10% shifted source singlets,25,5,10,Quad,8,0.923495288784932
+b,+ 10% shifted source singlets,25,5,10,Quad,9,0.864932895717395
+b,+ 10% shifted source singlets,25,5,10,Quad,10,0.863444534282762
+b,Doublets only,9,8,0,Quad,1,0.827617981407447
+b,Doublets only,9,8,0,Quad,2,0.820890243120402
+b,Doublets only,9,8,0,Quad,3,0.863517209463206
+b,Doublets only,9,8,0,Quad,4,0.852136975967939
+b,Doublets only,9,8,0,Quad,5,0.824214248070776
+b,Doublets only,9,8,0,Quad,6,0.858517677121777
+b,Doublets only,9,8,0,Quad,7,0.828371871364051
+b,Doublets only,9,8,0,Quad,8,0.863756907937633
+b,Doublets only,9,8,0,Quad,9,0.849022672598229
+b,Doublets only,9,8,0,Quad,10,0.862070744889373
+b,+ 2% shifted source singlets,26,8,2,Quad,1,0.825906060786365
+b,+ 2% shifted source singlets,26,8,2,Quad,2,0.823771220375892
+b,+ 2% shifted source singlets,26,8,2,Quad,3,0.872187259839583
+b,+ 2% shifted source singlets,26,8,2,Quad,4,0.85126673756162
+b,+ 2% shifted source singlets,26,8,2,Quad,5,0.832183602886899
+b,+ 2% shifted source singlets,26,8,2,Quad,6,0.857610590675334
+b,+ 2% shifted source singlets,26,8,2,Quad,7,0.829326794596061
+b,+ 2% shifted source singlets,26,8,2,Quad,8,0.863257762650461
+b,+ 2% shifted source singlets,26,8,2,Quad,9,0.842271548945803
+b,+ 2% shifted source singlets,26,8,2,Quad,10,0.86781158544381
+b,+ 10% shifted source singlets,27,8,10,Quad,1,0.844718690478969
+b,+ 10% shifted source singlets,27,8,10,Quad,2,0.832015335664654
+b,+ 10% shifted source singlets,27,8,10,Quad,3,0.89572667501693
+b,+ 10% shifted source singlets,27,8,10,Quad,4,0.847760562094935
+b,+ 10% shifted source singlets,27,8,10,Quad,5,0.800230130389631
+b,+ 10% shifted source singlets,27,8,10,Quad,6,0.861939941478029
+b,+ 10% shifted source singlets,27,8,10,Quad,7,0.810075303798292
+b,+ 10% shifted source singlets,27,8,10,Quad,8,0.856223871825174
+b,+ 10% shifted source singlets,27,8,10,Quad,9,0.867331471106757
+b,+ 10% shifted source singlets,27,8,10,Quad,10,0.857424541492284
+b,Doublets only,11,15,0,Quad,1,0.772001794213715
+b,Doublets only,11,15,0,Quad,2,0.769992853472376
+b,Doublets only,11,15,0,Quad,3,0.780233981081247
+b,Doublets only,11,15,0,Quad,4,0.799215565587614
+b,Doublets only,11,15,0,Quad,5,0.767101839123641
+b,Doublets only,11,15,0,Quad,6,0.796431870186758
+b,Doublets only,11,15,0,Quad,7,0.782532665475963
+b,Doublets only,11,15,0,Quad,8,0.772643325438133
+b,Doublets only,11,15,0,Quad,9,0.798984448243648
+b,Doublets only,11,15,0,Quad,10,0.789943348189468
+b,+ 2% shifted source singlets,28,15,2,Quad,1,0.769212967527869
+b,+ 2% shifted source singlets,28,15,2,Quad,2,0.772030824837663
+b,+ 2% shifted source singlets,28,15,2,Quad,3,0.7820258201983
+b,+ 2% shifted source singlets,28,15,2,Quad,4,0.800180440861087
+b,+ 2% shifted source singlets,28,15,2,Quad,5,0.764296464828636
+b,+ 2% shifted source singlets,28,15,2,Quad,6,0.79804050512745
+b,+ 2% shifted source singlets,28,15,2,Quad,7,0.775650633722136
+b,+ 2% shifted source singlets,28,15,2,Quad,8,0.77397184224466
+b,+ 2% shifted source singlets,28,15,2,Quad,9,0.798477713528655
+b,+ 2% shifted source singlets,28,15,2,Quad,10,0.78809186267894
+b,+ 10% shifted source singlets,29,15,10,Quad,1,0.777663588282332
+b,+ 10% shifted source singlets,29,15,10,Quad,2,0.761822972394252
+b,+ 10% shifted source singlets,29,15,10,Quad,3,0.771962719609372
+b,+ 10% shifted source singlets,29,15,10,Quad,4,0.782881361327244
+b,+ 10% shifted source singlets,29,15,10,Quad,5,0.75246644008435
+b,+ 10% shifted source singlets,29,15,10,Quad,6,0.801679052439049
+b,+ 10% shifted source singlets,29,15,10,Quad,7,0.785509768855316
+b,+ 10% shifted source singlets,29,15,10,Quad,8,0.77322090610058
+b,+ 10% shifted source singlets,29,15,10,Quad,9,0.770231153196913
+b,+ 10% shifted source singlets,29,15,10,Quad,10,0.780826467327198
+b,Doublets only,7,2,0,Ball,1,0.966605549531574
+b,Doublets only,7,2,0,Ball,2,0.881751650493548
+b,Doublets only,7,2,0,Ball,3,0.967278027768504
+b,Doublets only,7,2,0,Ball,4,0.881238088781567
+b,Doublets only,7,2,0,Ball,5,0.954211214780894
+b,Doublets only,7,2,0,Ball,6,0.962799661951084
+b,Doublets only,7,2,0,Ball,7,0.936855512747819
+b,Doublets only,7,2,0,Ball,8,0.960762457324264
+b,Doublets only,7,2,0,Ball,9,0.90150226709429
+b,Doublets only,7,2,0,Ball,10,0.95907611089793
+b,+ 2% shifted source singlets,22,2,2,Ball,1,0.966031882534665
+b,+ 2% shifted source singlets,22,2,2,Ball,2,0.885189246318686
+b,+ 2% shifted source singlets,22,2,2,Ball,3,0.970158057187531
+b,+ 2% shifted source singlets,22,2,2,Ball,4,0.868889756185216
+b,+ 2% shifted source singlets,22,2,2,Ball,5,0.954781229453479
+b,+ 2% shifted source singlets,22,2,2,Ball,6,0.962517389843672
+b,+ 2% shifted source singlets,22,2,2,Ball,7,0.936391836766604
+b,+ 2% shifted source singlets,22,2,2,Ball,8,0.960375549036851
+b,+ 2% shifted source singlets,22,2,2,Ball,9,0.903606532181778
+b,+ 2% shifted source singlets,22,2,2,Ball,10,0.962028018830079
+b,+ 10% shifted source singlets,23,2,10,Ball,1,0.953769073022621
+b,+ 10% shifted source singlets,23,2,10,Ball,2,0.872067540029799
+b,+ 10% shifted source singlets,23,2,10,Ball,3,0.952858501455553
+b,+ 10% shifted source singlets,23,2,10,Ball,4,0.875191884509019
+b,+ 10% shifted source singlets,23,2,10,Ball,5,0.956972325632094
+b,+ 10% shifted source singlets,23,2,10,Ball,6,0.956338449586421
+b,+ 10% shifted source singlets,23,2,10,Ball,7,0.940396126921041
+b,+ 10% shifted source singlets,23,2,10,Ball,8,0.964668867925919
+b,+ 10% shifted source singlets,23,2,10,Ball,9,0.912661826668944
+b,+ 10% shifted source singlets,23,2,10,Ball,10,0.956678134399824
+b,Doublets only,8,5,0,Ball,1,0.905314007994153
+b,Doublets only,8,5,0,Ball,2,0.881112359735161
+b,Doublets only,8,5,0,Ball,3,0.904316535021225
+b,Doublets only,8,5,0,Ball,4,0.837133210951159
+b,Doublets only,8,5,0,Ball,5,0.847997922835854
+b,Doublets only,8,5,0,Ball,6,0.914193945540291
+b,Doublets only,8,5,0,Ball,7,0.86915226264531
+b,Doublets only,8,5,0,Ball,8,0.919940282564032
+b,Doublets only,8,5,0,Ball,9,0.853006526326117
+b,Doublets only,8,5,0,Ball,10,0.909905503546993
+b,+ 2% shifted source singlets,24,5,2,Ball,1,0.907408489172797
+b,+ 2% shifted source singlets,24,5,2,Ball,2,0.880195098019257
+b,+ 2% shifted source singlets,24,5,2,Ball,3,0.900742636964846
+b,+ 2% shifted source singlets,24,5,2,Ball,4,0.837567921810614
+b,+ 2% shifted source singlets,24,5,2,Ball,5,0.85649827680888
+b,+ 2% shifted source singlets,24,5,2,Ball,6,0.913606545206603
+b,+ 2% shifted source singlets,24,5,2,Ball,7,0.85746951715674
+b,+ 2% shifted source singlets,24,5,2,Ball,8,0.917258881517315
+b,+ 2% shifted source singlets,24,5,2,Ball,9,0.855096765488782
+b,+ 2% shifted source singlets,24,5,2,Ball,10,0.919061271396003
+b,+ 10% shifted source singlets,25,5,10,Ball,1,0.908763432928322
+b,+ 10% shifted source singlets,25,5,10,Ball,2,0.872539245593111
+b,+ 10% shifted source singlets,25,5,10,Ball,3,0.901423955801346
+b,+ 10% shifted source singlets,25,5,10,Ball,4,0.836180417894114
+b,+ 10% shifted source singlets,25,5,10,Ball,5,0.84918738939596
+b,+ 10% shifted source singlets,25,5,10,Ball,6,0.909432887571426
+b,+ 10% shifted source singlets,25,5,10,Ball,7,0.817089397372832
+b,+ 10% shifted source singlets,25,5,10,Ball,8,0.919301613233904
+b,+ 10% shifted source singlets,25,5,10,Ball,9,0.850824238864293
+b,+ 10% shifted source singlets,25,5,10,Ball,10,0.903600649220429
+b,Doublets only,9,8,0,Ball,1,0.857733138526586
+b,Doublets only,9,8,0,Ball,2,0.826340206897953
+b,Doublets only,9,8,0,Ball,3,0.83295326951072
+b,Doublets only,9,8,0,Ball,4,0.814294881692733
+b,Doublets only,9,8,0,Ball,5,0.840170680044004
+b,Doublets only,9,8,0,Ball,6,0.840276029877562
+b,Doublets only,9,8,0,Ball,7,0.859454554336559
+b,Doublets only,9,8,0,Ball,8,0.863891432030412
+b,Doublets only,9,8,0,Ball,9,0.817017917918589
+b,Doublets only,9,8,0,Ball,10,0.871897529027952
+b,+ 2% shifted source singlets,26,8,2,Ball,1,0.855268537139685
+b,+ 2% shifted source singlets,26,8,2,Ball,2,0.823510322231931
+b,+ 2% shifted source singlets,26,8,2,Ball,3,0.8335858328024
+b,+ 2% shifted source singlets,26,8,2,Ball,4,0.817913540611159
+b,+ 2% shifted source singlets,26,8,2,Ball,5,0.840041472357584
+b,+ 2% shifted source singlets,26,8,2,Ball,6,0.848546898707721
+b,+ 2% shifted source singlets,26,8,2,Ball,7,0.848275157389907
+b,+ 2% shifted source singlets,26,8,2,Ball,8,0.862716092733743
+b,+ 2% shifted source singlets,26,8,2,Ball,9,0.821071449320543
+b,+ 2% shifted source singlets,26,8,2,Ball,10,0.867765989065959
+b,+ 10% shifted source singlets,27,8,10,Ball,1,0.853970813823655
+b,+ 10% shifted source singlets,27,8,10,Ball,2,0.821708104640942
+b,+ 10% shifted source singlets,27,8,10,Ball,3,0.843868544317829
+b,+ 10% shifted source singlets,27,8,10,Ball,4,0.800878073363372
+b,+ 10% shifted source singlets,27,8,10,Ball,5,0.836554588108673
+b,+ 10% shifted source singlets,27,8,10,Ball,6,0.807581962465904
+b,+ 10% shifted source singlets,27,8,10,Ball,7,0.847413441566342
+b,+ 10% shifted source singlets,27,8,10,Ball,8,0.861321044967222
+b,+ 10% shifted source singlets,27,8,10,Ball,9,0.810955672031511
+b,+ 10% shifted source singlets,27,8,10,Ball,10,0.865210499017064
+b,Doublets only,11,15,0,Ball,1,0.768126147097788
+b,Doublets only,11,15,0,Ball,2,0.75374136326679
+b,Doublets only,11,15,0,Ball,3,0.745947649751479
+b,Doublets only,11,15,0,Ball,4,0.753061744069096
+b,Doublets only,11,15,0,Ball,5,0.767025017627123
+b,Doublets only,11,15,0,Ball,6,0.774420238580939
+b,Doublets only,11,15,0,Ball,7,0.749473951547221
+b,Doublets only,11,15,0,Ball,8,0.762163500204738
+b,Doublets only,11,15,0,Ball,9,0.775495287756254
+b,Doublets only,11,15,0,Ball,10,0.778769323400793
+b,+ 2% shifted source singlets,28,15,2,Ball,1,0.767688592409516
+b,+ 2% shifted source singlets,28,15,2,Ball,2,0.757973788976027
+b,+ 2% shifted source singlets,28,15,2,Ball,3,0.745045404995635
+b,+ 2% shifted source singlets,28,15,2,Ball,4,0.752095371555093
+b,+ 2% shifted source singlets,28,15,2,Ball,5,0.761580923403396
+b,+ 2% shifted source singlets,28,15,2,Ball,6,0.778069912419525
+b,+ 2% shifted source singlets,28,15,2,Ball,7,0.754716624180831
+b,+ 2% shifted source singlets,28,15,2,Ball,8,0.759178913845022
+b,+ 2% shifted source singlets,28,15,2,Ball,9,0.772758395834616
+b,+ 2% shifted source singlets,28,15,2,Ball,10,0.77944417478833
+b,+ 10% shifted source singlets,29,15,10,Ball,1,0.76020365471959
+b,+ 10% shifted source singlets,29,15,10,Ball,2,0.755543138336007
+b,+ 10% shifted source singlets,29,15,10,Ball,3,0.750596908944673
+b,+ 10% shifted source singlets,29,15,10,Ball,4,0.749872802542979
+b,+ 10% shifted source singlets,29,15,10,Ball,5,0.738517675547032
+b,+ 10% shifted source singlets,29,15,10,Ball,6,0.776163275093072
+b,+ 10% shifted source singlets,29,15,10,Ball,7,0.757928049672916
+b,+ 10% shifted source singlets,29,15,10,Ball,8,0.752185668557074
+b,+ 10% shifted source singlets,29,15,10,Ball,9,0.771376868399167
+b,+ 10% shifted source singlets,29,15,10,Ball,10,0.780679905032076
+b,Doublets only,7,2,0,Shell,1,0.975876946573531
+b,Doublets only,7,2,0,Shell,2,0.963991026434932
+b,Doublets only,7,2,0,Shell,3,0.926744271091656
+b,Doublets only,7,2,0,Shell,4,0.954070399657097
+b,Doublets only,7,2,0,Shell,5,0.924721615240683
+b,Doublets only,7,2,0,Shell,6,0.975124107369724
+b,Doublets only,7,2,0,Shell,7,0.945685212111187
+b,Doublets only,7,2,0,Shell,8,0.968663188791364
+b,Doublets only,7,2,0,Shell,9,0.889615983430205
+b,Doublets only,7,2,0,Shell,10,0.917408794773224
+b,+ 2% shifted source singlets,22,2,2,Shell,1,0.974837751662634
+b,+ 2% shifted source singlets,22,2,2,Shell,2,0.949147842500858
+b,+ 2% shifted source singlets,22,2,2,Shell,3,0.919835012090475
+b,+ 2% shifted source singlets,22,2,2,Shell,4,0.950829479158006
+b,+ 2% shifted source singlets,22,2,2,Shell,5,0.893400389738575
+b,+ 2% shifted source singlets,22,2,2,Shell,6,0.977577620229183
+b,+ 2% shifted source singlets,22,2,2,Shell,7,0.944419753865345
+b,+ 2% shifted source singlets,22,2,2,Shell,8,0.969692493152382
+b,+ 2% shifted source singlets,22,2,2,Shell,9,0.896403708054788
+b,+ 2% shifted source singlets,22,2,2,Shell,10,0.945834406742419
+b,+ 10% shifted source singlets,23,2,10,Shell,1,0.960934624622231
+b,+ 10% shifted source singlets,23,2,10,Shell,2,0.939893429569472
+b,+ 10% shifted source singlets,23,2,10,Shell,3,0.903213136142237
+b,+ 10% shifted source singlets,23,2,10,Shell,4,0.955969965713628
+b,+ 10% shifted source singlets,23,2,10,Shell,5,0.951503941919041
+b,+ 10% shifted source singlets,23,2,10,Shell,6,0.971056428198048
+b,+ 10% shifted source singlets,23,2,10,Shell,7,0.952165123058964
+b,+ 10% shifted source singlets,23,2,10,Shell,8,0.970760995065654
+b,+ 10% shifted source singlets,23,2,10,Shell,9,0.926123078527638
+b,+ 10% shifted source singlets,23,2,10,Shell,10,0.900266193678621
+b,Doublets only,8,5,0,Shell,1,0.916433157140908
+b,Doublets only,8,5,0,Shell,2,0.876925990344441
+b,Doublets only,8,5,0,Shell,3,0.900906491632638
+b,Doublets only,8,5,0,Shell,4,0.924963201835438
+b,Doublets only,8,5,0,Shell,5,0.830722659891866
+b,Doublets only,8,5,0,Shell,6,0.919691377513464
+b,Doublets only,8,5,0,Shell,7,0.875844572495441
+b,Doublets only,8,5,0,Shell,8,0.930963020486899
+b,Doublets only,8,5,0,Shell,9,0.831312337227146
+b,Doublets only,8,5,0,Shell,10,0.876493276385023
+b,+ 2% shifted source singlets,24,5,2,Shell,1,0.915204521556077
+b,+ 2% shifted source singlets,24,5,2,Shell,2,0.874683436978555
+b,+ 2% shifted source singlets,24,5,2,Shell,3,0.908371341972286
+b,+ 2% shifted source singlets,24,5,2,Shell,4,0.925127403808803
+b,+ 2% shifted source singlets,24,5,2,Shell,5,0.847148962733118
+b,+ 2% shifted source singlets,24,5,2,Shell,6,0.921704937026001
+b,+ 2% shifted source singlets,24,5,2,Shell,7,0.872400726810131
+b,+ 2% shifted source singlets,24,5,2,Shell,8,0.930100123743244
+b,+ 2% shifted source singlets,24,5,2,Shell,9,0.832281963493577
+b,+ 2% shifted source singlets,24,5,2,Shell,10,0.877860543094045
+b,+ 10% shifted source singlets,25,5,10,Shell,1,0.919077953636369
+b,+ 10% shifted source singlets,25,5,10,Shell,2,0.864437236545237
+b,+ 10% shifted source singlets,25,5,10,Shell,3,0.853096639457523
+b,+ 10% shifted source singlets,25,5,10,Shell,4,0.915565320928918
+b,+ 10% shifted source singlets,25,5,10,Shell,5,0.837033309063685
+b,+ 10% shifted source singlets,25,5,10,Shell,6,0.921369828744641
+b,+ 10% shifted source singlets,25,5,10,Shell,7,0.865773527080822
+b,+ 10% shifted source singlets,25,5,10,Shell,8,0.93259939311937
+b,+ 10% shifted source singlets,25,5,10,Shell,9,0.833044363284233
+b,+ 10% shifted source singlets,25,5,10,Shell,10,0.873281916009101
+b,Doublets only,9,8,0,Shell,1,0.844747140039665
+b,Doublets only,9,8,0,Shell,2,0.840144154758995
+b,Doublets only,9,8,0,Shell,3,0.870557404157079
+b,Doublets only,9,8,0,Shell,4,0.85527631649026
+b,Doublets only,9,8,0,Shell,5,0.84110468825965
+b,Doublets only,9,8,0,Shell,6,0.872256218923691
+b,Doublets only,9,8,0,Shell,7,0.872463699227349
+b,Doublets only,9,8,0,Shell,8,0.882281928623917
+b,Doublets only,9,8,0,Shell,9,0.797182220341828
+b,Doublets only,9,8,0,Shell,10,0.877233664180517
+b,+ 2% shifted source singlets,26,8,2,Shell,1,0.845835958505994
+b,+ 2% shifted source singlets,26,8,2,Shell,2,0.834357532425563
+b,+ 2% shifted source singlets,26,8,2,Shell,3,0.874415110451981
+b,+ 2% shifted source singlets,26,8,2,Shell,4,0.858225310818754
+b,+ 2% shifted source singlets,26,8,2,Shell,5,0.850491311787818
+b,+ 2% shifted source singlets,26,8,2,Shell,6,0.873103759752141
+b,+ 2% shifted source singlets,26,8,2,Shell,7,0.872636733123535
+b,+ 2% shifted source singlets,26,8,2,Shell,8,0.881451730317934
+b,+ 2% shifted source singlets,26,8,2,Shell,9,0.79778266468952
+b,+ 2% shifted source singlets,26,8,2,Shell,10,0.875515928328492
+b,+ 10% shifted source singlets,27,8,10,Shell,1,0.832057024651653
+b,+ 10% shifted source singlets,27,8,10,Shell,2,0.81605349787309
+b,+ 10% shifted source singlets,27,8,10,Shell,3,0.87470223487907
+b,+ 10% shifted source singlets,27,8,10,Shell,4,0.846204910543158
+b,+ 10% shifted source singlets,27,8,10,Shell,5,0.824468426674023
+b,+ 10% shifted source singlets,27,8,10,Shell,6,0.86970906330125
+b,+ 10% shifted source singlets,27,8,10,Shell,7,0.850547732548236
+b,+ 10% shifted source singlets,27,8,10,Shell,8,0.876379408715604
+b,+ 10% shifted source singlets,27,8,10,Shell,9,0.807974032413697
+b,+ 10% shifted source singlets,27,8,10,Shell,10,0.877192169032696
+b,Doublets only,11,15,0,Shell,1,0.797821428107147
+b,Doublets only,11,15,0,Shell,2,0.780968679946056
+b,Doublets only,11,15,0,Shell,3,0.785639537069747
+b,Doublets only,11,15,0,Shell,4,0.819051572420392
+b,Doublets only,11,15,0,Shell,5,0.77013864734747
+b,Doublets only,11,15,0,Shell,6,0.795426169764956
+b,Doublets only,11,15,0,Shell,7,0.794852537206642
+b,Doublets only,11,15,0,Shell,8,0.767197178997948
+b,Doublets only,11,15,0,Shell,9,0.783372905415273
+b,Doublets only,11,15,0,Shell,10,0.776904780828917
+b,+ 2% shifted source singlets,28,15,2,Shell,1,0.799504753752517
+b,+ 2% shifted source singlets,28,15,2,Shell,2,0.781151031110437
+b,+ 2% shifted source singlets,28,15,2,Shell,3,0.785243342166259
+b,+ 2% shifted source singlets,28,15,2,Shell,4,0.816778092514918
+b,+ 2% shifted source singlets,28,15,2,Shell,5,0.771061733699902
+b,+ 2% shifted source singlets,28,15,2,Shell,6,0.80095117189871
+b,+ 2% shifted source singlets,28,15,2,Shell,7,0.785404211404203
+b,+ 2% shifted source singlets,28,15,2,Shell,8,0.76457776929655
+b,+ 2% shifted source singlets,28,15,2,Shell,9,0.778952064603296
+b,+ 2% shifted source singlets,28,15,2,Shell,10,0.77912081052252
+b,+ 10% shifted source singlets,29,15,10,Shell,1,0.796653571811482
+b,+ 10% shifted source singlets,29,15,10,Shell,2,0.779265527936236
+b,+ 10% shifted source singlets,29,15,10,Shell,3,0.780854987456995
+b,+ 10% shifted source singlets,29,15,10,Shell,4,0.800592344848834
+b,+ 10% shifted source singlets,29,15,10,Shell,5,0.75416544508587
+b,+ 10% shifted source singlets,29,15,10,Shell,6,0.808082052176564
+b,+ 10% shifted source singlets,29,15,10,Shell,7,0.784508021121173
+b,+ 10% shifted source singlets,29,15,10,Shell,8,0.769076658698852
+b,+ 10% shifted source singlets,29,15,10,Shell,9,0.788115846107424
+b,+ 10% shifted source singlets,29,15,10,Shell,10,0.817815724323462
+b,Doublets only,7,2,0,LR,1,0.961083291799442
+b,Doublets only,7,2,0,LR,2,0.865461795197572
+b,Doublets only,7,2,0,LR,3,0.955732691831083
+b,Doublets only,7,2,0,LR,4,0.88893472623165
+b,Doublets only,7,2,0,LR,5,0.939938830022709
+b,Doublets only,7,2,0,LR,6,0.951154780544001
+b,Doublets only,7,2,0,LR,7,0.924714092873834
+b,Doublets only,7,2,0,LR,8,0.958296394447796
+b,Doublets only,7,2,0,LR,9,0.899916054270064
+b,Doublets only,7,2,0,LR,10,0.93628709307073
+b,+ 2% shifted source singlets,22,2,2,LR,1,0.963606606589031
+b,+ 2% shifted source singlets,22,2,2,LR,2,0.871061492163225
+b,+ 2% shifted source singlets,22,2,2,LR,3,0.948447538525459
+b,+ 2% shifted source singlets,22,2,2,LR,4,0.889656850190798
+b,+ 2% shifted source singlets,22,2,2,LR,5,0.939885460392762
+b,+ 2% shifted source singlets,22,2,2,LR,6,0.950834821864402
+b,+ 2% shifted source singlets,22,2,2,LR,7,0.925097216469109
+b,+ 2% shifted source singlets,22,2,2,LR,8,0.958679192179898
+b,+ 2% shifted source singlets,22,2,2,LR,9,0.900309257068908
+b,+ 2% shifted source singlets,22,2,2,LR,10,0.947039828109969
+b,+ 10% shifted source singlets,23,2,10,LR,1,0.936378861162206
+b,+ 10% shifted source singlets,23,2,10,LR,2,0.861353084732939
+b,+ 10% shifted source singlets,23,2,10,LR,3,0.930002079170084
+b,+ 10% shifted source singlets,23,2,10,LR,4,0.914481459982646
+b,+ 10% shifted source singlets,23,2,10,LR,5,0.95146126173472
+b,+ 10% shifted source singlets,23,2,10,LR,6,0.950641747484305
+b,+ 10% shifted source singlets,23,2,10,LR,7,0.938763602175709
+b,+ 10% shifted source singlets,23,2,10,LR,8,0.963097885513164
+b,+ 10% shifted source singlets,23,2,10,LR,9,0.909590980464701
+b,+ 10% shifted source singlets,23,2,10,LR,10,0.926743801258946
+b,Doublets only,8,5,0,LR,1,0.90918101167479
+b,Doublets only,8,5,0,LR,2,0.866589279957504
+b,Doublets only,8,5,0,LR,3,0.884992237131662
+b,Doublets only,8,5,0,LR,4,0.874573402782873
+b,Doublets only,8,5,0,LR,5,0.837883583848002
+b,Doublets only,8,5,0,LR,6,0.914959600656674
+b,Doublets only,8,5,0,LR,7,0.843196142726831
+b,Doublets only,8,5,0,LR,8,0.917983197227303
+b,Doublets only,8,5,0,LR,9,0.848431005043329
+b,Doublets only,8,5,0,LR,10,0.869955050041791
+b,+ 2% shifted source singlets,24,5,2,LR,1,0.908577783879386
+b,+ 2% shifted source singlets,24,5,2,LR,2,0.865453901063648
+b,+ 2% shifted source singlets,24,5,2,LR,3,0.890364920927185
+b,+ 2% shifted source singlets,24,5,2,LR,4,0.873001741770849
+b,+ 2% shifted source singlets,24,5,2,LR,5,0.847518237467655
+b,+ 2% shifted source singlets,24,5,2,LR,6,0.915042503481842
+b,+ 2% shifted source singlets,24,5,2,LR,7,0.845168586277772
+b,+ 2% shifted source singlets,24,5,2,LR,8,0.915720241227631
+b,+ 2% shifted source singlets,24,5,2,LR,9,0.849748674142471
+b,+ 2% shifted source singlets,24,5,2,LR,10,0.894586850628902
+b,+ 10% shifted source singlets,25,5,10,LR,1,0.910678149285821
+b,+ 10% shifted source singlets,25,5,10,LR,2,0.858383144219355
+b,+ 10% shifted source singlets,25,5,10,LR,3,0.877505392539868
+b,+ 10% shifted source singlets,25,5,10,LR,4,0.840094130213133
+b,+ 10% shifted source singlets,25,5,10,LR,5,0.838359710569195
+b,+ 10% shifted source singlets,25,5,10,LR,6,0.913409992452463
+b,+ 10% shifted source singlets,25,5,10,LR,7,0.826536031663723
+b,+ 10% shifted source singlets,25,5,10,LR,8,0.919739992266946
+b,+ 10% shifted source singlets,25,5,10,LR,9,0.844712163895149
+b,+ 10% shifted source singlets,25,5,10,LR,10,0.849742309927554
+b,Doublets only,9,8,0,LR,1,0.849515282176182
+b,Doublets only,9,8,0,LR,2,0.828894253392547
+b,Doublets only,9,8,0,LR,3,0.836347060040248
+b,Doublets only,9,8,0,LR,4,0.825955475561439
+b,Doublets only,9,8,0,LR,5,0.842415448262065
+b,Doublets only,9,8,0,LR,6,0.862556126854859
+b,Doublets only,9,8,0,LR,7,0.812394425546157
+b,Doublets only,9,8,0,LR,8,0.869644339502756
+b,Doublets only,9,8,0,LR,9,0.801311164997495
+b,Doublets only,9,8,0,LR,10,0.865223619300888
+b,+ 2% shifted source singlets,26,8,2,LR,1,0.850010465509353
+b,+ 2% shifted source singlets,26,8,2,LR,2,0.826820596258618
+b,+ 2% shifted source singlets,26,8,2,LR,3,0.837831175620026
+b,+ 2% shifted source singlets,26,8,2,LR,4,0.829479359275124
+b,+ 2% shifted source singlets,26,8,2,LR,5,0.843325730739478
+b,+ 2% shifted source singlets,26,8,2,LR,6,0.862823272644933
+b,+ 2% shifted source singlets,26,8,2,LR,7,0.822348981750965
+b,+ 2% shifted source singlets,26,8,2,LR,8,0.868660424684654
+b,+ 2% shifted source singlets,26,8,2,LR,9,0.804264424663155
+b,+ 2% shifted source singlets,26,8,2,LR,10,0.863619044791989
+b,+ 10% shifted source singlets,27,8,10,LR,1,0.844822398200542
+b,+ 10% shifted source singlets,27,8,10,LR,2,0.820948626607182
+b,+ 10% shifted source singlets,27,8,10,LR,3,0.850650021265371
+b,+ 10% shifted source singlets,27,8,10,LR,4,0.816935010995113
+b,+ 10% shifted source singlets,27,8,10,LR,5,0.836718105094119
+b,+ 10% shifted source singlets,27,8,10,LR,6,0.86030269537304
+b,+ 10% shifted source singlets,27,8,10,LR,7,0.837609180465514
+b,+ 10% shifted source singlets,27,8,10,LR,8,0.863684644406237
+b,+ 10% shifted source singlets,27,8,10,LR,9,0.811829356489962
+b,+ 10% shifted source singlets,27,8,10,LR,10,0.862461297550129
+b,Doublets only,11,15,0,LR,1,0.772432670690616
+b,Doublets only,11,15,0,LR,2,0.755931239813934
+b,Doublets only,11,15,0,LR,3,0.754039261830453
+b,Doublets only,11,15,0,LR,4,0.773518702677935
+b,Doublets only,11,15,0,LR,5,0.759021227921417
+b,Doublets only,11,15,0,LR,6,0.775750550158682
+b,Doublets only,11,15,0,LR,7,0.758413580539828
+b,Doublets only,11,15,0,LR,8,0.765569785599408
+b,Doublets only,11,15,0,LR,9,0.768392672879484
+b,Doublets only,11,15,0,LR,10,0.768507808168877
+b,+ 2% shifted source singlets,28,15,2,LR,1,0.772378495908163
+b,+ 2% shifted source singlets,28,15,2,LR,2,0.762700562899859
+b,+ 2% shifted source singlets,28,15,2,LR,3,0.753562021731573
+b,+ 2% shifted source singlets,28,15,2,LR,4,0.775136921614126
+b,+ 2% shifted source singlets,28,15,2,LR,5,0.757648676557542
+b,+ 2% shifted source singlets,28,15,2,LR,6,0.779765861962319
+b,+ 2% shifted source singlets,28,15,2,LR,7,0.759417914765004
+b,+ 2% shifted source singlets,28,15,2,LR,8,0.761825751615848
+b,+ 2% shifted source singlets,28,15,2,LR,9,0.765748570309055
+b,+ 2% shifted source singlets,28,15,2,LR,10,0.769402531061198
+b,+ 10% shifted source singlets,29,15,10,LR,1,0.766342089127774
+b,+ 10% shifted source singlets,29,15,10,LR,2,0.754331887461364
+b,+ 10% shifted source singlets,29,15,10,LR,3,0.759280269419461
+b,+ 10% shifted source singlets,29,15,10,LR,4,0.769348360878797
+b,+ 10% shifted source singlets,29,15,10,LR,5,0.740913359005097
+b,+ 10% shifted source singlets,29,15,10,LR,6,0.782362641823841
+b,+ 10% shifted source singlets,29,15,10,LR,7,0.763530788930028
+b,+ 10% shifted source singlets,29,15,10,LR,8,0.759379778343114
+b,+ 10% shifted source singlets,29,15,10,LR,9,0.768404664993143
+b,+ 10% shifted source singlets,29,15,10,LR,10,0.772426664275072

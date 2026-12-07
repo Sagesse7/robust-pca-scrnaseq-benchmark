@@ -1,0 +1,16 @@
+TaskIndex,ParamID,Role,doublet_frac,source_shift_frac,DoubletControlParamID,ShiftControlParamID
+1,1,reference,,,,
+2,7,doublet_control,0.02,,,
+3,8,doublet_control,0.05,,,
+4,9,doublet_control,0.08,,,
+5,11,doublet_control,0.15,,,
+6,12,shift_control,,0.02,,
+7,16,shift_control,,0.1,,
+8,22,combined,0.02,0.02,7,12
+9,23,combined,0.02,0.1,7,16
+10,24,combined,0.05,0.02,8,12
+11,25,combined,0.05,0.1,8,16
+12,26,combined,0.08,0.02,9,12
+13,27,combined,0.08,0.1,9,16
+14,28,combined,0.15,0.02,11,12
+15,29,combined,0.15,0.1,11,16

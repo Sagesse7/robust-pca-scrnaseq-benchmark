@@ -106,7 +106,7 @@ package records.
 
 ## Subspace--clustering complementarity
 
-Supplementary Table S4 matches clustering-simulation outcomes to stability-simulation
+Supplementary Table S3 matches clustering-simulation outcomes to stability-simulation
 PC10 subspace similarity by `ParamID` and `Method` after averaging each metric
 across 10 independent replicates. The shared condition with 2% shifted cells and
 a shift magnitude of 2 is displayed in both mean-shift sweeps but counted once

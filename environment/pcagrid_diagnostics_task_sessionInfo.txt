@@ -1,0 +1,25 @@
+R version 4.5.0 (2025-04-11)
+Platform: aarch64-apple-darwin20
+Running under: macOS 27.2.1
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] C
+
+time zone: Asia/Tokyo
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] digest_0.6.37     rrcov_1.7-7       robustbase_0.99-6 mclust_6.1.2     
+[5] data.table_1.17.8
+
+loaded via a namespace (and not attached):
+[1] DEoptimR_1.1-4      compiler_4.5.0      mvtnorm_1.3-3      
+[4] grid_4.5.0          pcaPP_2.0-5         RhpcBLASctl_0.23-42
+[7] stats4_4.5.0        lattice_0.22-7     

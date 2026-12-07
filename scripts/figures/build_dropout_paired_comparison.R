@@ -94,4 +94,4 @@ if (nrow(paired_dropout_summary) != 10L ||
 }
 
 write.csv(paired_dropout_summary, output_file, row.names = FALSE)
-message("Wrote Supplementary Table S3 Source Data to: ", output_file)
+message("Wrote Supplementary Table S2 Source Data to: ", output_file)

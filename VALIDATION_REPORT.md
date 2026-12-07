@@ -2,6 +2,30 @@
 
 Initial validation date: 2026-08-07
 
+## Revised-manuscript release, 2026-12-06/07 (v1.1.0)
+
+- Started from public GitHub main commit `ea8a146`.
+- Ran, from the repository root and in order, every command in the "Replot
+  the supplied Source Data" section of `scripts/README.md`, including
+  `check_revision_text_values.R`; all completed, and every file in
+  `Source_Data/` was byte-identical before and after the run.
+- The 22 distributed figure PDFs (Figures 1--10 and S1--S12) were
+  pixel-identical at 300 dpi to the figures of the revised manuscript.
+- `check_revision_text_values.R` reproduced all 24 values it checks in the
+  text and captions.
+- The Source Data of the three new analyses, rebuilt from the full-rerun
+  outputs with `prepare_revision_source_data.R`, matched the distributed files
+  byte-for-byte.
+- The distributed simulation code was rerun locally for one replicate of a
+  combined condition and of a condition without background dropout. ARI values
+  and selected component counts matched the Source Data exactly; other metrics
+  differed by less than 1e-13.
+- All 59 distributed R files parsed successfully.
+
+This check did not rerun the full simulations, the PcaGrid model fits, or the
+real-data and runtime experiments. Pixel identity was checked in the recorded
+environment (`environment/figures_and_source_data_sessionInfo.txt`).
+
 ## Figure presentation validation, 2026-09-22 (v1.0.2)
 
 - Started from public GitHub main commit `458dfb7`; earlier validation sections

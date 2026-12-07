@@ -229,7 +229,7 @@ for (method in required_methods) {
       )]
     } else if (dimension == "Dropout") {
       row[, `:=`(
-        Figure = "Figure 3; Supplementary Table S3",
+        Figure = "Figure 3; Supplementary Table S2",
         Metric = "GMM PC10 ARI/NMI",
         Simulation_mean_value = lookup(dropout, method, "mean_value"),
         Simulation_mean_rank = lookup(dropout, method, "mean_rank"),

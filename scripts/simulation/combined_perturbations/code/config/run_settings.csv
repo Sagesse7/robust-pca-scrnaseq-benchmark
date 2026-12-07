@@ -1,0 +1,13 @@
+Setting,Value,Meaning
+repeats,10,Independent base-data replicates
+base-seed,12345,CleanSeed = base-seed + BaseID * 1000 + replicate
+kpc,20,"Both PC10 and PC20 are evaluated, following the original scripts"
+methods,"Grid,Hubert,PCP,PCA,Tau,Winsor,Quad,Ball,Shell,LR",Original method order
+alphas,0.05,Primary alpha only; optional sensitivity settings via CLI
+de-fac-loc,0.1,Original Splatter setting
+background-dropout-mid,0,Additional dropout is enabled; midpoint zero is not no-dropout
+clustering-seed-mode,common,Original final-submission clustering seed policy
+gmm-itmax,1000,Original final-submission iteration control
+perturbation-order,dropout_source_shift_doublet,Shift source singlets first; doublets sum frozen post-shift donor counts
+cell-overlap-policy,independent_source_shift_and_doublet_targets,Source shift and replacement targets sampled independently; doublets inherit donor shift status
+score-exclusion,doublets_only,Exclude doublets from ARI/NMI; shifted singlets remain included

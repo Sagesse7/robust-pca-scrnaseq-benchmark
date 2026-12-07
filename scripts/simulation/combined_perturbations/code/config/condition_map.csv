@@ -1,0 +1,16 @@
+ParamID,Role,Tier,OriginalParamID,BackgroundDropoutMid,DoubletControlParamID,ShiftControlParamID
+1,reference,baseline,1,0,,
+7,doublet_control,d02,7,0,,
+8,doublet_control,d05,8,0,,
+9,doublet_control,d08,9,0,,
+11,doublet_control,d15,11,0,,
+12,shift_control,s02,12,0,,
+16,shift_control,s10,16,0,,
+22,combined,d02_s02,,0,7,12
+23,combined,d02_s10,,0,7,16
+24,combined,d05_s02,,0,8,12
+25,combined,d05_s10,,0,8,16
+26,combined,d08_s02,,0,9,12
+27,combined,d08_s10,,0,9,16
+28,combined,d15_s02,,0,11,12
+29,combined,d15_s10,,0,11,16

@@ -107,7 +107,7 @@ stopifnot(
 
 output_file <- file.path(
   source_data_dir,
-  "TableS04_subspace_clustering_correlations_source_data.csv"
+  "TableS03_subspace_clustering_correlations_source_data.csv"
 )
 fwrite(correlations, output_file)
-cat("Wrote Supplementary Table S4 Source Data: ", output_file, "\n", sep = "")
+cat("Wrote Supplementary Table S3 Source Data: ", output_file, "\n", sep = "")
